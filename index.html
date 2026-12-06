@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upasi Shah | Frontend Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/image/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/image/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <a href="#" class="logo" aria-label="Upasi Shah Home">
+          <img src="assets/image/upasi-logo-5-code.svg" alt="Upasi Shah Logo">
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Toggle navigation menu">
+        <label for="menu-toggle" class="menu-backdrop" aria-hidden="true"></label>
+
+        <nav class="nav" aria-label="Primary Navigation">
+          <div class="mobile-menu-header">
+            <a href="#" class="logo" aria-label="Upasi Shah Home">
+              <img src="assets/image/upasi-logo-5-code.svg" alt="Upasi Shah Logo">
+            </a>
+            <label for="menu-toggle" class="menu-close" aria-label="Close navigation menu">
+              <span class="close-line"></span>
+              <span class="close-line"></span>
+            </label>
+          </div>
+          <ul>
+            <li><a href="#home" class="is-active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#services">Toolkit</a></li>
+            <li class="mobile-cta">
+              <a href="#contact" class="header-cta-link">
+                <span>Let's talk</span>
+                <span class="cta-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="header-cta-link">
+            <span>Let's talk</span>
+            <span class="cta-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+          <label for="menu-toggle" class="menu-toggle" aria-label="Open navigation menu">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-intro">
+            <p class="hero-greeting">Hey there. I&rsquo;m</p>
+            <h1 class="hero-name">
+              <span class="hero-first-name">Upasi</span>
+              <span class="hero-last-name">Shah</span>
+            </h1>
+            <p class="hero-summary">
+              Frontend Developer building responsive, clean, and interactive web interfaces using HTML, CSS, JavaScript, GSAP, WordPress &amp; Shopify.
+            </p>
+            <a href="mailto:upasishah1032@gmail.com" class="hero-cta-link">
+              <span>Let&rsquo;s Connect</span>
+              <span class="hero-cta-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-card-wrap">
+            <div class="hero-profile-card">
+              <div class="hero-image-box">
+                <img src="assets/image/upasi-hero.webp" alt="Upasi Shah - Frontend Developer">
+                <div class="hero-socials" aria-label="Social links">
+                  <a href="https://www.linkedin.com/in/upasi-shah-222242172" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/upasi-shah" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.48 2 2 6.59 2 12.25C2 16.78 4.87 20.61 8.84 21.97C9.34 22.06 9.52 21.75 9.52 21.48C9.52 21.24 9.51 20.44 9.51 19.59C7 20.06 6.35 18.96 6.15 18.38C6.04 18.09 5.55 17.2 5.12 16.96C4.77 16.77 4.27 16.3 5.11 16.29C5.9 16.28 6.47 17.03 6.66 17.34C7.57 18.9 9.02 18.46 9.6 18.19C9.69 17.52 9.95 17.07 10.24 16.81C8.02 16.55 5.69 15.67 5.69 11.75C5.69 10.64 6.08 9.72 6.71 9C6.61 8.74 6.26 7.69 6.81 6.28C6.81 6.28 7.65 6.01 9.56 7.33C10.36 7.1 11.21 6.99 12.06 6.99C12.91 6.99 13.76 7.1 14.56 7.33C16.47 6 17.31 6.28 17.31 6.28C17.86 7.69 17.51 8.74 17.41 9C18.04 9.72 18.43 10.63 18.43 11.75C18.43 15.68 16.09 16.55 13.86 16.81C14.23 17.13 14.55 17.75 14.55 18.71C14.55 20.09 14.54 21.2 14.54 21.48C14.54 21.75 14.72 22.07 15.22 21.97C19.19 20.61 22.06 16.77 22.06 12.25C22.06 6.59 17.58 2 12 2Z"/>
+                    </svg>
+                  </a>
+                  <a href="mailto:upasishah1032@gmail.com" aria-label="Email Upasi Shah">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2"/>
+                      <path d="M3 7L12 13L21 7"/>
+                    </svg>
+                  </a>
+                  <a href="tel:+919054112168" aria-label="Call Upasi Shah">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 16.92V19.92C22.0011 20.483 21.7536 21.018 21.3218 21.3852C20.89 21.7525 20.3176 21.9154 19.75 21.83C16.6728 21.4956 13.717 20.4441 11.12 18.76C8.70382 17.2247 6.65533 15.1762 5.12 12.76C3.43 10.1512 2.37824 7.181 2.05 4.09C1.96472 3.5245 2.12661 2.9538 2.4919 2.5226C2.85719 2.0914 3.38956 1.8424 3.95 1.84H6.95C7.95986 1.8301 8.81729 2.5673 8.96 3.567C9.08662 4.5271 9.32145 5.4697 9.66 6.377C9.93454 7.1072 9.76007 7.9296 9.21 8.487L7.94 9.757C9.36355 12.2605 11.4365 14.3334 13.94 15.757L15.21 14.487C15.7674 13.9369 16.5898 13.7625 17.32 14.037C18.2273 14.3755 19.1699 14.6104 20.13 14.737C21.1407 14.881 21.8825 15.7544 21.86 16.777L22 16.92Z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="hero-availability">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Available for new projects</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-highlight">
+            <div class="hero-badge-note">
+              <span>Manektech, Ahmedabad</span>
+              <span>Nov 2025 &ndash; Present</span>
+            </div>
+            <h2 class="hero-role">
+              <span class="hero-role-primary">Frontend</span>
+              <span class="hero-role-secondary">Developer</span>
+            </h2>
+            <div class="hero-metrics">
+              <div class="hero-stack-pills" aria-label="Core technologies">
+                <span class="stack-pill">HTML</span>
+                <span class="stack-pill">CSS</span>
+                <span class="stack-pill">JS</span>
+                <span class="stack-pill">GSAP</span>
+                <span class="stack-pill stack-pill-dark">WP</span>
+              </div>
+              <p class="hero-metric-title">
+                <strong>9.03 CGPA</strong>
+                <span>B.Tech CSE &middot; MSc London</span>
+              </p>
+              <p class="hero-metric-sub">Nadiad, Gujarat &middot; WordPress &amp; Shopify</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="companies-section" aria-label="Companies worked with">
+      <div class="container">
+        <p class="companies-title">Companies I&rsquo;ve worked with</p>
+        <div class="companies-marquee">
+          <div class="companies-track">
+            <ul class="companies-list">
+              <li class="company-item">Webcare Infoway</li>
+              <li class="company-item">Simform</li>
+              <li class="company-item">Squad Technologies</li>
+              <li class="company-item">Manektech</li>
+              <li class="company-item">Webcare Infoway</li>
+              <li class="company-item">Simform</li>
+              <li class="company-item">Squad Technologies</li>
+              <li class="company-item">Manektech</li>
+            </ul>
+
+            <ul class="companies-list" aria-hidden="true">
+              <li class="company-item">Webcare Infoway</li>
+              <li class="company-item">Simform</li>
+              <li class="company-item">Squad Technologies</li>
+              <li class="company-item">Manektech</li>
+              <li class="company-item">Webcare Infoway</li>
+              <li class="company-item">Simform</li>
+              <li class="company-item">Squad Technologies</li>
+              <li class="company-item">Manektech</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-label="About Upasi Shah">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <h2 class="about-heading">
+              I&rsquo;m Upasi Shah, a frontend developer who turns Figma designs into
+              <span class="about-heading-muted">clean, responsive web interfaces.</span>
+            </h2>
+
+            <div class="about-contacts">
+              <a href="tel:+919054112168" class="about-contact-item">
+                <span class="about-contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="17" rx="2"/>
+                    <path d="M8 2V6M16 2V6M3 10H21"/>
+                    <path d="M10.5 14C10.5 15.8 11.7 17 13.5 17C14.1 17 14.7 16.8 15.1 16.5" />
+                  </svg>
+                </span>
+                <span class="about-contact-text">
+                  <span class="about-contact-label">Call Today</span>
+                  <span class="about-contact-value">+91 9054112168</span>
+                </span>
+              </a>
+
+              <a href="mailto:upasishah1032@gmail.com" class="about-contact-item">
+                <span class="about-contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="M3 7L12 13L21 7"/>
+                  </svg>
+                </span>
+                <span class="about-contact-text">
+                  <span class="about-contact-label">Email Me</span>
+                  <span class="about-contact-value">upasishah1032@gmail.com</span>
+                </span>
+              </a>
+            </div>
+
+            <a href="#work" class="about-cta-link">
+              <span>See My Works</span>
+              <span class="about-cta-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="about-gallery">
+            <div class="about-card">
+              <img src="assets/image/about-mockup-tablet.webp" alt="Responsive tablet interface showcase">
+            </div>
+            <div class="about-card">
+              <img src="assets/image/about-mockup-laptop.webp" alt="Editorial web design laptop showcase">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase-section" aria-label="Experience and project highlights">
+      <div class="container">
+        <h2 class="showcase-heading">
+          Focused on semantic markup, responsive CSS, and smooth JavaScript interactions across
+          <span class="showcase-heading-muted">custom websites and web apps.</span>
+        </h2>
+
+        <div class="showcase-bottom">
+          <a href="#work" class="showcase-media-card" aria-label="View interactive frontend showcase and projects">
+            <img src="assets/image/showcase-preview.webp" alt="Code editor and responsive dark web UI preview">
+            <span class="showcase-play-btn" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5.14V19.14L19 12.14L8 5.14Z"/>
+              </svg>
+            </span>
+          </a>
+
+          <div class="showcase-stats">
+            <div class="stat-item">
+              <p class="stat-value">2+</p>
+              <p class="stat-label">Years of Experience</p>
+            </div>
+            <div class="stat-item">
+              <p class="stat-value">20+</p>
+              <p class="stat-label">Projects Delivered</p>
+            </div>
+            <div class="stat-item">
+              <p class="stat-value">100%</p>
+              <p class="stat-label">Responsive Builds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works-section" id="work" aria-label="My recent works">
+      <div class="container">
+        <div class="works-header">
+          <h2 class="works-heading">
+            My Recent <span class="works-heading-muted">Works</span>
+          </h2>
+          <p class="works-subtitle">
+            Selected builds across Shopify Liquid theme customization, JavaScript UI apps, and full-stack coursework.
+          </p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-media">
+              <img src="assets/image/work-5g-edge.webp" alt="5G and Edge Computing UI concept displayed on laptop">
+            </div>
+            <div class="work-body">
+              <div class="work-title-row">
+                <h3 class="work-title">5G &amp; Edge Computing</h3>
+                <span class="work-tag">Wearables &amp; UI</span>
+              </div>
+              <p class="work-desc">
+                Explored how edge computing complements 5G networks by enabling low-latency processing and storage closer to wearable devices.
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="assets/image/work-shopify.webp" alt="Custom Shopify online store interface displayed on tablet">
+            </div>
+            <div class="work-body">
+              <div class="work-title-row">
+                <h3 class="work-title">Custom Shopify Storefront</h3>
+                <span class="work-tag">Liquid &middot; JS</span>
+              </div>
+              <p class="work-desc">
+                Customized live Shopify themes with Liquid, HTML, CSS, and JavaScript, including unique product pages, advanced filtering, and custom checkout flows.
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="assets/image/work-ems.webp" alt="Employee Management System web application displayed on laptop">
+            </div>
+            <div class="work-body">
+              <div class="work-title-row">
+                <h3 class="work-title">Employee Management System</h3>
+                <span class="work-tag">JavaScript</span>
+              </div>
+              <p class="work-desc">
+                Collaborative web application built with a JavaScript library to help organizations organize and maintain employee records efficiently.
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media">
+              <img src="assets/image/work-car-rental.webp" alt="Car Rental System booking interface displayed on tablet">
+            </div>
+            <div class="work-body">
+              <div class="work-title-row">
+                <h3 class="work-title">Car Rental System</h3>
+                <span class="work-tag">MySQL &middot; JS &middot; PHP</span>
+              </div>
+              <p class="work-desc">
+                Group web platform built with MySQL, JavaScript, and PHP to streamline and automate manual rental car booking workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services" aria-label="Services offered">
+      <div class="container">
+        <span class="section-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Services</span>
+        </span>
+
+        <div class="services-header">
+          <div class="services-heading-group">
+            <h2 class="services-heading">
+              My <span class="services-heading-muted">Services</span>
+            </h2>
+            <p class="services-subtitle">
+              Responsive frontend engineering and custom CMS builds focused on speed and maintainability.
+            </p>
+          </div>
+
+          <a href="#work" class="services-cta-link">
+            <span>View All Projects</span>
+            <span class="services-cta-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="services-list">
+          <details class="service-item" open>
+            <summary class="service-summary">
+              <span class="service-title">Frontend Development</span>
+              <span class="service-toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="service-body">
+              <div class="service-details">
+                <p class="service-description">
+                  I build responsive, cross-browser-compatible websites from Figma designs using clean, semantic HTML, CSS, SCSS, and modern JavaScript.
+                </p>
+                <ul class="service-bullets">
+                  <li>Accurate Figma-to-code implementation</li>
+                  <li>Mobile-first responsive layouts &amp; performance optimization</li>
+                  <li>Cross-browser UI components with Bootstrap &amp; jQuery</li>
+                </ul>
+              </div>
+              <div class="service-media">
+                <img src="assets/image/service-frontend.webp" alt="Responsive frontend tablet and smartphone showcase">
+              </div>
+            </div>
+          </details>
+
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-title">WordPress &amp; Shopify</span>
+              <span class="service-toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="service-body">
+              <div class="service-details">
+                <p class="service-description">
+                  I craft scalable CMS and e-commerce storefronts using WordPress (Gutenberg, Kadence Blocks, Elementor), Webflow, and Shopify Liquid.
+                </p>
+                <ul class="service-bullets">
+                  <li>Custom Gutenberg blocks, Kadence &amp; Elementor layouts</li>
+                  <li>Shopify Liquid theme customization, filtering &amp; checkout flows</li>
+                  <li>Clean, maintainable templates optimized for fast load times</li>
+                </ul>
+              </div>
+              <div class="service-media">
+                <img src="assets/image/service-cms.webp" alt="WordPress and Shopify CMS layout mockup">
+              </div>
+            </div>
+          </details>
+
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-title">Web Animation &amp; Interaction</span>
+              <span class="service-toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="service-body">
+              <div class="service-details">
+                <p class="service-description">
+                  I implement custom GSAP timelines, scroll-triggered reveals, and clean UI transitions that support usability.
+                </p>
+                <ul class="service-bullets">
+                  <li>GSAP scroll choreography &amp; smooth UI transitions</li>
+                  <li>Design systems, wireframes &amp; interactive prototypes in Figma</li>
+                  <li>Lightweight motion built with accessibility in mind</li>
+                </ul>
+              </div>
+              <div class="service-media">
+                <img src="assets/image/service-animation.webp" alt="Interactive web animation UI showcase">
+              </div>
+            </div>
+          </details>
+
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-title">UI/UX &amp; Design Systems</span>
+              <span class="service-toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="service-body">
+              <div class="service-details">
+                <p class="service-description">
+                  Backed by hands-on UI design experience, I create structured wireframes, reusable component libraries, and interactive prototypes in Figma.
+                </p>
+                <ul class="service-bullets">
+                  <li>Design systems, style guides &amp; reusable UI components</li>
+                  <li>Wireframing &amp; interactive prototyping in Figma and Adobe XD</li>
+                </ul>
+              </div>
+              <div class="service-media">
+                <img src="assets/image/service-design-system.webp" alt="Figma component library and design system tablet mockup">
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section" aria-label="Why choose me">
+      <div class="container">
+        <div class="why-header">
+          <h2 class="why-heading">
+            Why <span class="why-heading-muted">Choose me</span>
+          </h2>
+          <p class="why-subtitle">
+            Combining UI precision, responsive frontend engineering, and custom CMS builds for reliable websites.
+          </p>
+        </div>
+
+        <input type="radio" name="why-card" id="why-1" class="why-radio">
+        <input type="radio" name="why-card" id="why-2" class="why-radio" checked>
+        <input type="radio" name="why-card" id="why-3" class="why-radio">
+        <input type="radio" name="why-card" id="why-4" class="why-radio">
+
+        <div class="why-grid">
+          <label for="why-1" class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+                <path d="M16 2L17.4 11.2L24.5 5.2L19.6 13.1L29 12.2L20.4 16L29 19.8L19.6 18.9L24.5 26.8L17.4 20.8L16 30L14.6 20.8L7.5 26.8L12.4 18.9L3 19.8L11.6 16L3 12.2L12.4 13.1L7.5 5.2L14.6 11.2L16 2Z"/>
+              </svg>
+            </span>
+            <span class="why-card-body">
+              <span class="why-card-title">Figma-to-Code Accuracy</span>
+              <span class="why-card-desc">
+                Translating Figma and Adobe XD designs into semantic HTML and CSS with consistent spacing and visual fidelity.
+              </span>
+            </span>
+          </label>
+
+          <label for="why-2" class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+                <path d="M16 2C16.8 2 17.5 2.7 17.5 3.5V7.5C17.5 8.3 16.8 9 16 9C15.2 9 14.5 8.3 14.5 7.5V3.5C14.5 2.7 15.2 2 16 2ZM16 23C16.8 23 17.5 23.7 17.5 24.5V28.5C17.5 29.3 16.8 30 16 30C15.2 30 14.5 29.3 14.5 28.5V24.5C14.5 23.7 15.2 23 16 23ZM2 16C2 15.2 2.7 14.5 3.5 14.5H7.5C8.3 14.5 9 15.2 9 16C9 16.8 8.3 17.5 7.5 17.5H3.5C2.7 17.5 2 16.8 2 16ZM23 16C23 15.2 23.7 14.5 24.5 14.5H28.5C29.3 14.5 30 15.2 30 16C30 16.8 29.3 17.5 28.5 17.5H24.5C23.7 17.5 23 16.8 23 16ZM6.1 6.1C6.7 5.5 7.6 5.5 8.2 6.1L11 8.9C11.6 9.5 11.6 10.4 11 11C10.4 11.6 9.5 11.6 8.9 11L6.1 8.2C5.5 7.6 5.5 6.7 6.1 6.1ZM21 21C21.6 20.4 22.5 20.4 23.1 21L25.9 23.8C26.5 24.4 26.5 25.3 25.9 25.9C25.3 26.5 24.4 26.5 23.8 25.9L21 23.1C20.4 22.5 20.4 21.6 21 21ZM25.9 6.1C26.5 6.7 26.5 7.6 25.9 8.2L23.1 11C22.5 11.6 21.6 11.6 21 11C20.4 10.4 20.4 9.5 21 8.9L23.8 6.1C24.4 5.5 25.3 5.5 25.9 6.1ZM11 21C11.6 21.6 11.6 22.5 11 23.1L8.2 25.9C7.6 26.5 6.7 26.5 6.1 25.9C5.5 25.3 5.5 24.4 6.1 23.8L8.9 21C9.5 20.4 10.4 20.4 11 21Z"/>
+              </svg>
+            </span>
+            <span class="why-card-body">
+              <span class="why-card-title">Smooth Interactive Motion</span>
+              <span class="why-card-desc">
+                Using GSAP and modern JavaScript for smooth scroll triggers and UI transitions without hurting page performance.
+              </span>
+            </span>
+          </label>
+
+          <label for="why-3" class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                <rect x="4" y="4" width="10" height="10" rx="2"/>
+                <rect x="18" y="4" width="10" height="10" rx="2"/>
+                <rect x="4" y="18" width="10" height="10" rx="2"/>
+                <rect x="18" y="18" width="10" height="10" rx="2"/>
+              </svg>
+            </span>
+            <span class="why-card-body">
+              <span class="why-card-title">WordPress &amp; Shopify</span>
+              <span class="why-card-desc">
+                Building and customizing WordPress sites with Gutenberg, Kadence, and Elementor alongside custom Shopify Liquid storefronts.
+              </span>
+            </span>
+          </label>
+
+          <label for="why-4" class="why-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="12.5" cy="12.5" r="6"/>
+                <circle cx="19.5" cy="12.5" r="6"/>
+                <circle cx="12.5" cy="19.5" r="6"/>
+                <circle cx="19.5" cy="19.5" r="6"/>
+              </svg>
+            </span>
+            <span class="why-card-body">
+              <span class="why-card-title">Cross-Browser Reliability</span>
+              <span class="why-card-desc">
+                Tested across modern browsers and viewports from 320px mobile to 1920px+ displays for consistent layouts.
+              </span>
+            </span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-section" aria-label="Design and engineering philosophy">
+      <div class="container">
+        <p class="statement-text">
+          I write clean, structured frontend code that turns detailed layouts into
+          <span class="statement-text-muted">fast, reliable web experiences.</span>
+        </p>
+      </div>
+      <div class="statement-decor" aria-hidden="true">
+        <svg class="statement-wave" width="210" height="190" viewBox="0 0 210 190" fill="none">
+          <path d="M22 184C22 152 54 148 54 118C54 88 92 84 92 54C92 24 134 22 134 -6" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="credentials-section" id="credentials" aria-label="Certifications and education">
+      <div class="container">
+        <div class="credentials-header">
+          <span class="section-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Credentials</span>
+          </span>
+          <h2 class="credentials-heading">
+            Certifications &amp; <span class="credentials-heading-muted">Education</span>
+          </h2>
+          <p class="credentials-subtitle">
+            Academic foundation in computer science paired with technical certifications and coding challenges.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="education-cards">
+            <article class="edu-card">
+              <span class="edu-badge">2023 &ndash; 2024</span>
+              <h3 class="edu-degree">MSc Computing &amp; Technology</h3>
+              <p class="edu-school">Northumbria University, London</p>
+            </article>
+
+            <article class="edu-card">
+              <span class="edu-badge">2018 &ndash; 2022 &middot; CGPA 9.03</span>
+              <h3 class="edu-degree">B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="edu-school">Charusat University</p>
+            </article>
+          </div>
+
+          <div class="certifications-list">
+            <article class="cert-item">
+              <div class="cert-info">
+                <h3 class="cert-title">Programming for Everybody (Python)</h3>
+                <p class="cert-org">Coursera</p>
+              </div>
+              <span class="cert-tag">Certification</span>
+            </article>
+
+            <article class="cert-item">
+              <div class="cert-info">
+                <h3 class="cert-title">Webathon Participation</h3>
+                <p class="cert-org">Progate</p>
+              </div>
+              <span class="cert-tag">Webathon</span>
+            </article>
+
+            <article class="cert-item">
+              <div class="cert-info">
+                <h3 class="cert-title">Code of Duty Participation</h3>
+                <p class="cert-org">Cognizance at CHARUSAT</p>
+              </div>
+              <span class="cert-tag">Hackathon</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience" aria-label="Work experience">
+      <div class="container">
+        <div class="experience-header">
+          <span class="section-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Experience</span>
+          </span>
+          <h2 class="experience-heading">
+            Work <span class="experience-heading-muted">Experience</span>
+          </h2>
+          <p class="experience-subtitle">
+            Hands-on frontend engineering, custom CMS development, and UI design across product and agency teams.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-media">
+            <img src="assets/image/experience-workspace.webp" alt="Laptop code editor and Figma UI wireframe workspace">
+          </div>
+
+          <div class="experience-list">
+            <article class="experience-item">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" fill="#7FB5CB"/>
+                    <path d="M12 3L20 7.5L12 12L4 7.5L12 3Z" fill="#A5D1E2"/>
+                    <path d="M12 12L20 7.5V16.5L12 21V12Z" fill="#639BB2"/>
+                  </svg>
+                </span>
+                <div class="experience-role-text">
+                  <h3 class="experience-company">Manektech</h3>
+                  <p class="experience-role">Frontend Developer</p>
+                </div>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-period">2025 | Present</p>
+                <p class="experience-location">Ahmedabad</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" fill="#7FB5CB"/>
+                    <path d="M12 3L20 7.5L12 12L4 7.5L12 3Z" fill="#A5D1E2"/>
+                    <path d="M12 12L20 7.5V16.5L12 21V12Z" fill="#639BB2"/>
+                  </svg>
+                </span>
+                <div class="experience-role-text">
+                  <h3 class="experience-company">Squad Technologies</h3>
+                  <p class="experience-role">Junior HTML Developer</p>
+                </div>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-period">2022 | 2023</p>
+                <p class="experience-location">Ahmedabad</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" fill="#7FB5CB"/>
+                    <path d="M12 3L20 7.5L12 12L4 7.5L12 3Z" fill="#A5D1E2"/>
+                    <path d="M12 12L20 7.5V16.5L12 21V12Z" fill="#639BB2"/>
+                  </svg>
+                </span>
+                <div class="experience-role-text">
+                  <h3 class="experience-company">Simform Solutions</h3>
+                  <p class="experience-role">Frontend Developer Trainee</p>
+                </div>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-period">2021 | 2022</p>
+                <p class="experience-location">Ahmedabad</p>
+              </div>
+            </article>
+
+            <article class="experience-item">
+              <div class="experience-role-wrap">
+                <span class="experience-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" fill="#7FB5CB"/>
+                    <path d="M12 3L20 7.5L12 12L4 7.5L12 3Z" fill="#A5D1E2"/>
+                    <path d="M12 12L20 7.5V16.5L12 21V12Z" fill="#639BB2"/>
+                  </svg>
+                </span>
+                <div class="experience-role-text">
+                  <h3 class="experience-company">Webcare Infoway</h3>
+                  <p class="experience-role">UI Designer Intern</p>
+                </div>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-period">2021 | 2021</p>
+                <p class="experience-location">Rajkot</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner-section" aria-label="Call to action">
+      <div class="cta-banner-bg" aria-hidden="true">
+        <img src="assets/image/cta-architecture.webp" alt="">
+      </div>
+      <div class="container">
+        <div class="cta-banner-top">
+          <h2 class="cta-banner-heading">
+            Ready to Bring Your Next Web Project to Life?
+          </h2>
+          <p class="cta-banner-subtitle">
+            Need a responsive Figma-to-HTML build, a custom WordPress or Shopify theme, or smooth GSAP interactions? Let&rsquo;s work together.
+          </p>
+          <a href="#contact" class="cta-banner-btn">
+            <span>Get in Touch</span>
+            <span class="cta-banner-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="cta-highlights">
+          <p class="cta-highlight-title">
+            Built with Modern Frontend Standards &amp; Clean Code
+          </p>
+          <div class="cta-highlight-stat">
+            <p class="cta-highlight-value">4+</p>
+            <p class="cta-highlight-label">Tech &amp; Agency Teams</p>
+          </div>
+          <div class="cta-highlight-stat">
+            <p class="cta-highlight-value">MSc</p>
+            <p class="cta-highlight-label">Computing &amp; Tech, London</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-mesh" aria-hidden="true">
+      <svg viewBox="0 0 520 340" fill="none">
+        <path d="M20 330C110 240 190 265 270 195C340 135 420 140 510 50" stroke="currentColor" stroke-width="1"/>
+        <path d="M55 340C140 250 215 275 295 208C365 148 440 155 520 75" stroke="currentColor" stroke-width="1"/>
+        <path d="M90 340C170 260 240 285 320 220C388 162 458 170 520 102" stroke="currentColor" stroke-width="1"/>
+        <path d="M125 340C200 270 265 295 345 234C410 180 475 188 520 130" stroke="currentColor" stroke-width="1"/>
+        <path d="M160 340C230 282 292 305 370 248C432 200 490 208 520 160" stroke="currentColor" stroke-width="1"/>
+        <path d="M200 340C265 294 322 315 398 265C454 222 502 228 520 192" stroke="currentColor" stroke-width="1"/>
+        <path d="M140 340L390 110M185 340L435 120M230 340L480 135M275 340L515 155M320 340L520 185" stroke="currentColor" stroke-width="0.9"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer-inner">
+        <h2 class="footer-heading">Let&rsquo;s Work Together</h2>
+        <p class="footer-subtitle">Reach out for projects, collaborations, or opportunities.</p>
+
+        <a href="#footer-message" class="footer-cta-btn">Send a Message</a>
+
+        <form class="footer-form-wrap" action="mailto:upasishah1032@gmail.com" method="GET">
+          <label for="footer-message" class="footer-form-label">Let's connect</label>
+          <div class="footer-form-row">
+            <input
+              type="text"
+              id="footer-message"
+              name="body"
+              class="footer-input"
+              placeholder="Enter your message"
+              required
+            >
+            <button type="submit" class="footer-submit-btn">Send</button>
+          </div>
+        </form>
+
+        <div class="footer-contacts">
+          <a href="tel:+919054112168" class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92V19.92C22.0011 20.483 21.7536 21.018 21.3218 21.3852C20.89 21.7525 20.3176 21.9154 19.75 21.83C16.6728 21.4956 13.717 20.4441 11.12 18.76C8.70382 17.2247 6.65533 15.1762 5.12 12.76C3.43 10.1512 2.37824 7.181 2.05 4.09C1.96472 3.5245 2.12661 2.9538 2.4919 2.5226C2.85719 2.0914 3.38956 1.8424 3.95 1.84H6.95C7.95986 1.8301 8.81729 2.5673 8.96 3.567C9.08662 4.5271 9.32145 5.4697 9.66 6.377C9.93454 7.1072 9.76007 7.9296 9.21 8.487L7.94 9.757C9.36355 12.2605 11.4365 14.3334 13.94 15.757L15.21 14.487C15.7674 13.9369 16.5898 13.7625 17.32 14.037C18.2273 14.3755 19.1699 14.6104 20.13 14.737C21.1407 14.881 21.8825 15.7544 21.86 16.777L22 16.92Z"/>
+              </svg>
+            </span>
+            <span class="footer-contact-text">
+              <span class="footer-contact-label">Call or WhatsApp</span>
+              <span class="footer-contact-value">+91 90541 12168</span>
+            </span>
+          </a>
+
+          <a href="mailto:upasishah1032@gmail.com" class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7L12 13L21 7"/>
+              </svg>
+            </span>
+            <span class="footer-contact-text">
+              <span class="footer-contact-label">Email Me</span>
+              <span class="footer-contact-value">upasishah1032@gmail.com</span>
+            </span>
+          </a>
+
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6L9 3L15 6L21 3V18L15 21L9 18L3 21V6Z"/>
+                <path d="M9 3V18M15 6V21"/>
+              </svg>
+            </span>
+            <span class="footer-contact-text">
+              <span class="footer-contact-label">Based in</span>
+              <span class="footer-contact-value">Gujarat, India</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-links" aria-label="Quick links">
+          <a href="https://www.linkedin.com/in/upasi-shah-222242172" target="_blank" rel="noopener noreferrer" class="footer-pill-link">LinkedIn</a>
+          <a href="https://github.com/upasi-shah" target="_blank" rel="noopener noreferrer" class="footer-pill-link">GitHub</a>
+          <a href="#services" class="footer-pill-link">WordPress</a>
+          <a href="mailto:upasishah1032@gmail.com?subject=Resume%20Request%20-%20Upasi%20Shah" class="footer-pill-link">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
