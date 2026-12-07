@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Upasi Shah | Frontend Developer</title>
-  <link rel="icon" type="image/svg+xml" href="assets/image/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/image/favicon.svg">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/image/favicon.png">
+  <link rel="icon" type="image/webp" sizes="512x512" href="assets/image/favicon.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/image/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -13,7 +14,7 @@
     <div class="container">
       <div class="header-main">
         <a href="#" class="logo" aria-label="Upasi Shah Home">
-          <img src="assets/image/upasi-logo-5-code.svg" alt="Upasi Shah Logo">
+          <img src="assets/image/upasi-logo.webp" alt="Upasi Shah Logo" title="Upasi Shah - Frontend Developer" width="66" height="60">
         </a>
 
         <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Toggle navigation menu">
@@ -22,7 +23,7 @@
         <nav class="nav" aria-label="Primary Navigation">
           <div class="mobile-menu-header">
             <a href="#" class="logo" aria-label="Upasi Shah Home">
-              <img src="assets/image/upasi-logo-5-code.svg" alt="Upasi Shah Logo">
+              <img src="assets/image/upasi-logo.webp" alt="Upasi Shah Logo" title="Upasi Shah - Frontend Developer" width="54" height="49">
             </a>
             <label for="menu-toggle" class="menu-close" aria-label="Close navigation menu">
               <span class="close-line"></span>
@@ -37,7 +38,7 @@
             <li><a href="#services">Toolkit</a></li>
             <li class="mobile-cta">
               <a href="#contact" class="header-cta-link">
-                <span>Let's talk</span>
+                <span class="btn-roll" data-text="Let's talk"><span>Let's talk</span></span>
                 <span class="cta-arrow" aria-hidden="true">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -50,7 +51,7 @@
 
         <div class="header-actions">
           <a href="#contact" class="header-cta-link">
-            <span>Let's talk</span>
+            <span class="btn-roll" data-text="Let's talk"><span>Let's talk</span></span>
             <span class="cta-arrow" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -68,6 +69,7 @@
   </header>
   <main>
     <section class="hero section" id="home">
+      <canvas class="hero-dots-canvas" aria-hidden="true"></canvas>
       <div class="container">
         <div class="hero-grid">
           <div class="hero-intro">
@@ -80,7 +82,7 @@
               Frontend Developer building responsive, clean, and interactive web interfaces using HTML, CSS, JavaScript, GSAP, WordPress &amp; Shopify.
             </p>
             <a href="mailto:upasishah1032@gmail.com" class="hero-cta-link">
-              <span>Let&rsquo;s Connect</span>
+              <span class="btn-roll" data-text="Let&rsquo;s Connect"><span>Let&rsquo;s Connect</span></span>
               <span class="hero-cta-arrow" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -125,15 +127,15 @@
           </div>
 
           <div class="hero-highlight">
-            <div class="hero-badge-note">
+            <!-- <div class="hero-badge-note">
               <span>Manektech, Ahmedabad</span>
               <span>Nov 2025 &ndash; Present</span>
-            </div>
+            </div> -->
             <h2 class="hero-role">
               <span class="hero-role-primary">Frontend</span>
               <span class="hero-role-secondary">Developer</span>
             </h2>
-            <div class="hero-metrics">
+            <!-- <div class="hero-metrics">
               <div class="hero-stack-pills" aria-label="Core technologies">
                 <span class="stack-pill">HTML</span>
                 <span class="stack-pill">CSS</span>
@@ -146,7 +148,7 @@
                 <span>B.Tech CSE &middot; MSc London</span>
               </p>
               <p class="hero-metric-sub">Nadiad, Gujarat &middot; WordPress &amp; Shopify</p>
-            </div>
+            </div> -->
           </div>
         </div>
       </div>
@@ -158,25 +160,57 @@
         <div class="companies-marquee">
           <div class="companies-track">
             <ul class="companies-list">
-              <li class="company-item">Webcare Infoway</li>
-              <li class="company-item">Simform</li>
-              <li class="company-item">Squad Technologies</li>
-              <li class="company-item">Manektech</li>
-              <li class="company-item">Webcare Infoway</li>
-              <li class="company-item">Simform</li>
-              <li class="company-item">Squad Technologies</li>
-              <li class="company-item">Manektech</li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-webcare-infoway.webp" alt="Webcare Infoway company logo" title="Webcare Infoway" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-simform.webp" alt="Simform company logo" title="Simform" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-squad-technologies.webp" alt="Squad Technologies Pvt. Ltd. company logo" title="Squad Technologies Pvt. Ltd." width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-manektech.webp" alt="ManekTech company logo" title="ManekTech" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-webcare-infoway.webp" alt="Webcare Infoway company logo" title="Webcare Infoway" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-simform.webp" alt="Simform company logo" title="Simform" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-squad-technologies.webp" alt="Squad Technologies Pvt. Ltd. company logo" title="Squad Technologies Pvt. Ltd." width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-manektech.webp" alt="ManekTech company logo" title="ManekTech" width="180" height="55" loading="lazy">
+              </li>
             </ul>
 
             <ul class="companies-list" aria-hidden="true">
-              <li class="company-item">Webcare Infoway</li>
-              <li class="company-item">Simform</li>
-              <li class="company-item">Squad Technologies</li>
-              <li class="company-item">Manektech</li>
-              <li class="company-item">Webcare Infoway</li>
-              <li class="company-item">Simform</li>
-              <li class="company-item">Squad Technologies</li>
-              <li class="company-item">Manektech</li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-webcare-infoway.webp" alt="Webcare Infoway company logo" title="Webcare Infoway" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-simform.webp" alt="Simform company logo" title="Simform" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-squad-technologies.webp" alt="Squad Technologies Pvt. Ltd. company logo" title="Squad Technologies Pvt. Ltd." width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-manektech.webp" alt="ManekTech company logo" title="ManekTech" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-webcare-infoway.webp" alt="Webcare Infoway company logo" title="Webcare Infoway" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-simform.webp" alt="Simform company logo" title="Simform" width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-squad-technologies.webp" alt="Squad Technologies Pvt. Ltd. company logo" title="Squad Technologies Pvt. Ltd." width="180" height="55" loading="lazy">
+              </li>
+              <li class="company-item">
+                <img class="company-logo" src="assets/image/logo-manektech.webp" alt="ManekTech company logo" title="ManekTech" width="180" height="55" loading="lazy">
+              </li>
             </ul>
           </div>
         </div>
@@ -187,7 +221,7 @@
       <div class="container">
         <div class="about-grid">
           <div class="about-content">
-            <h2 class="about-heading">
+            <h2 class="about-heading" data-scroll-reveal>
               I&rsquo;m Upasi Shah, a frontend developer who turns Figma designs into
               <span class="about-heading-muted">clean, responsive web interfaces.</span>
             </h2>
@@ -222,7 +256,7 @@
             </div>
 
             <a href="#work" class="about-cta-link">
-              <span>See My Works</span>
+              <span class="btn-roll" data-text="See My Works"><span>See My Works</span></span>
               <span class="about-cta-arrow" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -245,7 +279,7 @@
 
     <section class="showcase-section" aria-label="Experience and project highlights">
       <div class="container">
-        <h2 class="showcase-heading">
+        <h2 class="showcase-heading" data-scroll-reveal>
           Focused on semantic markup, responsive CSS, and smooth JavaScript interactions across
           <span class="showcase-heading-muted">custom websites and web apps.</span>
         </h2>
@@ -371,7 +405,7 @@
           </div>
 
           <a href="#work" class="services-cta-link">
-            <span>View All Projects</span>
+            <span class="btn-roll" data-text="View All Projects"><span>View All Projects</span></span>
             <span class="services-cta-arrow" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -381,92 +415,104 @@
         </div>
 
         <div class="services-list">
-          <details class="service-item" open>
-            <summary class="service-summary">
+          <article class="service-item">
+            <button type="button" class="service-summary" aria-expanded="false">
               <span class="service-title">Frontend Development</span>
-              <span class="service-toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="service-body">
-              <div class="service-details">
-                <p class="service-description">
-                  I build responsive, cross-browser-compatible websites from Figma designs using clean, semantic HTML, CSS, SCSS, and modern JavaScript.
-                </p>
-                <ul class="service-bullets">
-                  <li>Accurate Figma-to-code implementation</li>
-                  <li>Mobile-first responsive layouts &amp; performance optimization</li>
-                  <li>Cross-browser UI components with Bootstrap &amp; jQuery</li>
-                </ul>
-              </div>
-              <div class="service-media">
-                <img src="assets/image/service-frontend.webp" alt="Responsive frontend tablet and smartphone showcase">
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-body">
+                  <div class="service-details">
+                    <p class="service-description">
+                      I build responsive, cross-browser-compatible websites from Figma designs using clean, semantic HTML, CSS, SCSS, and modern JavaScript.
+                    </p>
+                    <ul class="service-bullets">
+                      <li>Accurate Figma-to-code implementation</li>
+                      <li>Mobile-first responsive layouts &amp; performance optimization</li>
+                      <li>Cross-browser UI components with Bootstrap &amp; jQuery</li>
+                    </ul>
+                  </div>
+                  <div class="service-media">
+                    <img src="assets/image/service-frontend.webp" alt="Responsive frontend tablet and smartphone showcase">
+                  </div>
+                </div>
               </div>
             </div>
-          </details>
+          </article>
 
-          <details class="service-item">
-            <summary class="service-summary">
+          <article class="service-item">
+            <button type="button" class="service-summary" aria-expanded="false">
               <span class="service-title">WordPress &amp; Shopify</span>
-              <span class="service-toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="service-body">
-              <div class="service-details">
-                <p class="service-description">
-                  I craft scalable CMS and e-commerce storefronts using WordPress (Gutenberg, Kadence Blocks, Elementor), Webflow, and Shopify Liquid.
-                </p>
-                <ul class="service-bullets">
-                  <li>Custom Gutenberg blocks, Kadence &amp; Elementor layouts</li>
-                  <li>Shopify Liquid theme customization, filtering &amp; checkout flows</li>
-                  <li>Clean, maintainable templates optimized for fast load times</li>
-                </ul>
-              </div>
-              <div class="service-media">
-                <img src="assets/image/service-cms.webp" alt="WordPress and Shopify CMS layout mockup">
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-body">
+                  <div class="service-details">
+                    <p class="service-description">
+                      I craft scalable CMS and e-commerce storefronts using WordPress (Gutenberg, Kadence Blocks, Elementor), Webflow, and Shopify Liquid.
+                    </p>
+                    <ul class="service-bullets">
+                      <li>Custom Gutenberg blocks, Kadence &amp; Elementor layouts</li>
+                      <li>Shopify Liquid theme customization, filtering &amp; checkout flows</li>
+                      <li>Clean, maintainable templates optimized for fast load times</li>
+                    </ul>
+                  </div>
+                  <div class="service-media">
+                    <img src="assets/image/service-cms.webp" alt="WordPress and Shopify CMS layout mockup">
+                  </div>
+                </div>
               </div>
             </div>
-          </details>
+          </article>
 
-          <details class="service-item">
-            <summary class="service-summary">
+          <article class="service-item">
+            <button type="button" class="service-summary" aria-expanded="false">
               <span class="service-title">Web Animation &amp; Interaction</span>
-              <span class="service-toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="service-body">
-              <div class="service-details">
-                <p class="service-description">
-                  I implement custom GSAP timelines, scroll-triggered reveals, and clean UI transitions that support usability.
-                </p>
-                <ul class="service-bullets">
-                  <li>GSAP scroll choreography &amp; smooth UI transitions</li>
-                  <li>Design systems, wireframes &amp; interactive prototypes in Figma</li>
-                  <li>Lightweight motion built with accessibility in mind</li>
-                </ul>
-              </div>
-              <div class="service-media">
-                <img src="assets/image/service-animation.webp" alt="Interactive web animation UI showcase">
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-body">
+                  <div class="service-details">
+                    <p class="service-description">
+                      I implement custom GSAP timelines, scroll-triggered reveals, and clean UI transitions that support usability.
+                    </p>
+                    <ul class="service-bullets">
+                      <li>GSAP scroll choreography &amp; smooth UI transitions</li>
+                      <li>Design systems, wireframes &amp; interactive prototypes in Figma</li>
+                      <li>Lightweight motion built with accessibility in mind</li>
+                    </ul>
+                  </div>
+                  <div class="service-media">
+                    <img src="assets/image/service-animation.webp" alt="Interactive web animation UI showcase">
+                  </div>
+                </div>
               </div>
             </div>
-          </details>
+          </article>
 
-          <details class="service-item">
-            <summary class="service-summary">
+          <article class="service-item">
+            <button type="button" class="service-summary" aria-expanded="false">
               <span class="service-title">UI/UX &amp; Design Systems</span>
-              <span class="service-toggle-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="service-body">
-              <div class="service-details">
-                <p class="service-description">
-                  Backed by hands-on UI design experience, I create structured wireframes, reusable component libraries, and interactive prototypes in Figma.
-                </p>
-                <ul class="service-bullets">
-                  <li>Design systems, style guides &amp; reusable UI components</li>
-                  <li>Wireframing &amp; interactive prototyping in Figma and Adobe XD</li>
-                </ul>
-              </div>
-              <div class="service-media">
-                <img src="assets/image/service-design-system.webp" alt="Figma component library and design system tablet mockup">
+            </button>
+            <div class="service-panel">
+              <div class="service-panel-inner">
+                <div class="service-body">
+                  <div class="service-details">
+                    <p class="service-description">
+                      Backed by hands-on UI design experience, I create structured wireframes, reusable component libraries, and interactive prototypes in Figma.
+                    </p>
+                    <ul class="service-bullets">
+                      <li>Design systems, style guides &amp; reusable UI components</li>
+                      <li>Wireframing &amp; interactive prototyping in Figma and Adobe XD</li>
+                    </ul>
+                  </div>
+                  <div class="service-media">
+                    <img src="assets/image/service-design-system.webp" alt="Figma component library and design system tablet mockup">
+                  </div>
+                </div>
               </div>
             </div>
-          </details>
+          </article>
         </div>
       </div>
     </section>
@@ -482,8 +528,8 @@
           </p>
         </div>
 
-        <input type="radio" name="why-card" id="why-1" class="why-radio">
-        <input type="radio" name="why-card" id="why-2" class="why-radio" checked>
+        <input type="radio" name="why-card" id="why-1" class="why-radio" checked>
+        <input type="radio" name="why-card" id="why-2" class="why-radio">
         <input type="radio" name="why-card" id="why-3" class="why-radio">
         <input type="radio" name="why-card" id="why-4" class="why-radio">
 
@@ -555,7 +601,7 @@
 
     <section class="statement-section" aria-label="Design and engineering philosophy">
       <div class="container">
-        <p class="statement-text">
+        <p class="statement-text" data-scroll-reveal>
           I write clean, structured frontend code that turns detailed layouts into
           <span class="statement-text-muted">fast, reliable web experiences.</span>
         </p>
@@ -744,7 +790,7 @@
             Need a responsive Figma-to-HTML build, a custom WordPress or Shopify theme, or smooth GSAP interactions? Let&rsquo;s work together.
           </p>
           <a href="#contact" class="cta-banner-btn">
-            <span>Get in Touch</span>
+            <span class="btn-roll" data-text="Get in Touch"><span>Get in Touch</span></span>
             <span class="cta-banner-arrow" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -788,7 +834,7 @@
         <h2 class="footer-heading">Let&rsquo;s Work Together</h2>
         <p class="footer-subtitle">Reach out for projects, collaborations, or opportunities.</p>
 
-        <a href="#footer-message" class="footer-cta-btn">Send a Message</a>
+        <a href="#footer-message" class="footer-cta-btn"><span class="btn-roll" data-text="Send a Message"><span>Send a Message</span></span></a>
 
         <form class="footer-form-wrap" action="mailto:upasishah1032@gmail.com" method="GET">
           <label for="footer-message" class="footer-form-label">Let's connect</label>
@@ -801,7 +847,7 @@
               placeholder="Enter your message"
               required
             >
-            <button type="submit" class="footer-submit-btn">Send</button>
+            <button type="submit" class="footer-submit-btn"><span class="btn-roll" data-text="Send"><span>Send</span></span></button>
           </div>
         </form>
 
