@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="Simform Solutions logo">
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <polygon points="31,11 15,22 15,29.5 31,18.5" fill="#F24B59"/>
+  <polygon points="15,22 31,32.5 31,40 15,29.5" fill="#DF263A"/>
+  <polygon points="31,20 47,30.5 47,38 31,27.5" fill="#CA1D2F"/>
+  <polygon points="47,30.5 31,41.5 31,52 47,38" fill="#F24B59"/>
+</svg>

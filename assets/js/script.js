@@ -82,7 +82,7 @@
       canvas.height = Math.max(1, Math.floor(height * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      const step = width < 640 ? 18 : 15;
+      const step = width < 640 ? 34 : 30;
       const cols = Math.ceil(width / step) + 1;
       const rows = Math.ceil(height / step) + 1;
       const offsetX = (width - (cols - 1) * step) / 2;
@@ -103,8 +103,8 @@
             Math.min(ny / 0.12, (1 - ny) / 0.12, 1)
           );
           const rightAccentBias = nx > 0.52 ? 1.25 : 0.72;
-          const baseAlpha = Math.max(0.08, Math.min(0.42, (0.12 + facetWave * 0.22) * rightAccentBias * edgeFade));
-          const baseRadius = 1.15 + facetWave * 0.95;
+          const baseAlpha = Math.max(0.07, Math.min(0.29, (0.09 + facetWave * 0.16) * rightAccentBias * edgeFade));
+          const baseRadius = 0.95 + facetWave * 0.65;
 
           dots.push({
             homeX: x,
@@ -171,12 +171,12 @@
           dot.energy = 0;
         }
 
-        const radius = dot.baseRadius + dot.energy * 1.45;
-        const alpha = Math.min(0.9, dot.baseAlpha + dot.energy * 0.58);
+        const radius = dot.baseRadius + dot.energy * 1.25;
+        const alpha = Math.min(0.68, dot.baseAlpha + dot.energy * 0.45);
 
         ctx.fillStyle = dot.energy > 0.2
-          ? `rgba(143, 186, 28, ${alpha.toFixed(3)})`
-          : `rgba(125, 130, 140, ${alpha.toFixed(3)})`;
+          ? `rgba(148, 192, 34, ${alpha.toFixed(3)})`
+          : `rgba(148, 154, 166, ${alpha.toFixed(3)})`;
 
         ctx.beginPath();
         ctx.arc(dot.x, dot.y, radius, 0, Math.PI * 2);

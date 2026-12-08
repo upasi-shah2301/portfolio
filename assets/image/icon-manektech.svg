@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-label="ManekTech logo">
+  <rect width="64" height="64" rx="14" fill="#D81F28"/>
+  <path d="M13.5 38.5V26.5C13.5 22.2 18.8 22.2 21.8 26.2C24.8 22.2 30.1 22.2 30.1 26.5V38.5M21.8 26.2V38.5" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40.5 20V34.2C40.5 37.6 42.8 39 46.5 38.8M40.5 26H47.5" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="38.2,11.5 44.5,15.5 38.2,15.5" fill="#FFFFFF"/>
+  <rect x="11.5" y="44.5" width="39" height="4" rx="1" fill="#FFFFFF"/>
+</svg>
