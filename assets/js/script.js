@@ -94,17 +94,19 @@
           const x = offsetX + c * step;
           const y = offsetY + r * step;
 
-          // Subtle diagonal studio facet density matching reference halftone geometry
+          // Even, well-defined dot pattern with gentle edge softening so no dots disappear
           const nx = x / Math.max(width, 1);
           const ny = y / Math.max(height, 1);
           const facetWave = Math.abs(Math.sin(nx * 5.2 + ny * 2.4));
-          const edgeFade = Math.min(
-            Math.min(nx / 0.1, (1 - nx) / 0.1, 1),
-            Math.min(ny / 0.12, (1 - ny) / 0.12, 1)
+          const edgeFade = Math.max(
+            0.75,
+            Math.min(
+              Math.min(nx / 0.08, (1 - nx) / 0.08, 1),
+              Math.min(ny / 0.1, (1 - ny) / 0.1, 1)
+            )
           );
-          const rightAccentBias = nx > 0.52 ? 1.25 : 0.72;
-          const baseAlpha = Math.max(0.07, Math.min(0.29, (0.09 + facetWave * 0.16) * rightAccentBias * edgeFade));
-          const baseRadius = 0.95 + facetWave * 0.65;
+          const baseAlpha = Math.max(0.22, Math.min(0.32, (0.26 + facetWave * 0.06) * edgeFade));
+          const baseRadius = 1.15 + facetWave * 0.2;
 
           dots.push({
             homeX: x,
@@ -172,11 +174,11 @@
         }
 
         const radius = dot.baseRadius + dot.energy * 1.25;
-        const alpha = Math.min(0.68, dot.baseAlpha + dot.energy * 0.45);
+        const alpha = Math.min(0.78, dot.baseAlpha + dot.energy * 0.48);
 
         ctx.fillStyle = dot.energy > 0.2
-          ? `rgba(148, 192, 34, ${alpha.toFixed(3)})`
-          : `rgba(148, 154, 166, ${alpha.toFixed(3)})`;
+          ? `rgba(126, 170, 22, ${alpha.toFixed(3)})`
+          : `rgba(96, 102, 114, ${alpha.toFixed(3)})`;
 
         ctx.beginPath();
         ctx.arc(dot.x, dot.y, radius, 0, Math.PI * 2);
@@ -453,9 +455,468 @@
     });
   }
 
+  /**
+   * Wrap words inside all portfolio headings and trigger a consistent masked
+   * slide-up reveal on initial load (hero) or when scrolled into view.
+   */
+  function initHeadingReveal() {
+    const headings = Array.from(
+      document.querySelectorAll(
+        ".hero-name, .hero-role, .works-heading, .services-heading, .why-heading, .workflow-heading, .credentials-heading, .experience-heading, .cta-banner-heading, .footer-heading"
+      )
+    );
+    if (!headings.length || prefersReducedMotion) {
+      return;
+    }
+
+    headings.forEach((heading) => {
+      const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let current = walker.nextNode();
+      while (current) {
+        textNodes.push(current);
+        current = walker.nextNode();
+      }
+
+      let wordIndex = 0;
+      textNodes.forEach((node) => {
+        const text = node.nodeValue || "";
+        if (!text.trim()) {
+          return;
+        }
+        const fragment = document.createDocumentFragment();
+        const tokens = text.split(/(\s+)/);
+        tokens.forEach((token) => {
+          if (!token) {
+            return;
+          }
+          if (/^\s+$/.test(token)) {
+            fragment.appendChild(document.createTextNode(token));
+          } else {
+            const mask = document.createElement("span");
+            mask.className = "heading-mask";
+
+            const word = document.createElement("span");
+            word.className = "heading-word";
+            word.style.setProperty("--word-delay", `${Math.min(wordIndex, 10) * 45}ms`);
+            word.textContent = token;
+
+            mask.appendChild(word);
+            fragment.appendChild(mask);
+            wordIndex += 1;
+          }
+        });
+        node.parentNode.replaceChild(fragment, node);
+      });
+    });
+
+    const revealHeading = (el) => el.classList.add("is-visible");
+
+    if (!("IntersectionObserver" in window)) {
+      headings.forEach(revealHeading);
+      return;
+    }
+
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) {
+            return;
+          }
+          revealHeading(entry.target);
+          obs.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
+    );
+
+    headings.forEach((heading) => {
+      const rect = heading.getBoundingClientRect();
+      if (rect.top < vh * 0.92 && rect.bottom > 0) {
+        window.requestAnimationFrame(() => revealHeading(heading));
+      } else {
+        observer.observe(heading);
+      }
+    });
+  }
+
+  /**
+   * Animate the footer panoramic dotted-particle mountain road, drifting sky
+   * particles, parallax ridges, and an articulated dog silhouette running up
+   * and down the hills.
+   */
+  function initFooterTrail() {
+    const canvas = document.querySelector(".footer-trail-canvas");
+    if (!canvas) {
+      return;
+    }
+
+    const ctx = canvas.getContext("2d");
+    if (!ctx) {
+      return;
+    }
+
+    let width = 0;
+    let height = 0;
+    let rafId = 0;
+    let isVisible = true;
+    let scroll = 0;
+    let legPhase = 0;
+    let lastTime = 0;
+    let skyParticles = [];
+    const pawDust = [];
+
+    function createSkyParticles() {
+      const count = Math.max(28, Math.floor(width / 26));
+      skyParticles = Array.from({ length: count }, (_, i) => ({
+        x: Math.random() * width,
+        y: Math.random() * (height * 0.72),
+        r: 0.7 + (i % 3) * 0.35,
+        vy: 0.08 + Math.random() * 0.14,
+        vx: -0.06 - Math.random() * 0.08,
+        twinkle: Math.random() * Math.PI * 2,
+        isLime: i % 11 === 0
+      }));
+    }
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = canvas.getBoundingClientRect();
+      width = Math.max(1, rect.width);
+      height = Math.max(1, rect.height);
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      createSkyParticles();
+    }
+
+    function concavePeak(wx, period, shift, power) {
+      const raw = (((wx + shift) % period) + period) % period;
+      const t = raw / period;
+      const tri = 1 - Math.abs(t * 2 - 1);
+      return Math.pow(tri, power);
+    }
+
+    function getBackRidgeY(wx) {
+      const p1 = concavePeak(wx, 760, 140, 2.35) * (height * 0.48);
+      const p2 = concavePeak(wx, 490, 310, 2.2) * (height * 0.24);
+      return height * 0.68 - Math.max(p1, p2);
+    }
+
+    function getMidRidgeY(wx) {
+      const p1 = concavePeak(wx, 620, 40, 2.35) * (height * 0.42);
+      const p2 = concavePeak(wx, 380, 220, 2.1) * (height * 0.2);
+      return height * 0.78 - Math.max(p1, p2);
+    }
+
+    function getTrailY(wx) {
+      const p1 = concavePeak(wx, 540, 210, 2.2) * (height * 0.3);
+      const p2 = concavePeak(wx, 330, 80, 2.0) * (height * 0.14);
+      return height * 0.88 - Math.max(p1, p2);
+    }
+
+    function drawPineTree(x, baseY, scale, color) {
+      const treeH = 22 * scale;
+      const tiers = 6;
+
+      ctx.strokeStyle = color;
+      ctx.lineWidth = Math.max(0.85, 1.05 * scale);
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      // Central spire trunk
+      ctx.beginPath();
+      ctx.moveTo(x, baseY);
+      ctx.lineTo(x, baseY - treeH);
+      ctx.stroke();
+
+      // Skeletal chevron pine branches stacked up the trunk
+      for (let t = 0; t < tiers; t += 1) {
+        const progress = t / tiers;
+        const apexY = baseY - treeH * (0.24 + progress * 0.72);
+        const span = (6.2 - progress * 4.4) * scale;
+        const drop = (3.4 - progress * 1.4) * scale;
+
+        ctx.beginPath();
+        ctx.moveTo(x - span, apexY + drop);
+        ctx.lineTo(x, apexY);
+        ctx.lineTo(x + span, apexY + drop);
+        ctx.stroke();
+      }
+    }
+
+    function drawDottedRidge(getY, offset, dotStep, dotRadius, color) {
+      ctx.fillStyle = color;
+      const start = Math.floor(offset / dotStep) * dotStep - offset;
+      for (let x = start; x <= width + dotStep; x += dotStep) {
+        const y = getY(x + offset);
+        ctx.beginPath();
+        ctx.arc(x, y, dotRadius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    function drawClimbingStag(x, y, angle, phase) {
+      const stride = Math.sin(phase);
+      const counter = Math.sin(phase + Math.PI * 0.85);
+      const lift = Math.abs(Math.sin(phase)) * 2.1;
+      const stretch = Math.cos(phase) * 0.045;
+
+      ctx.save();
+      ctx.translate(x, y - 9.5 - lift);
+      ctx.rotate(angle);
+      ctx.scale(1 + stretch, 1 - stretch * 0.4);
+
+      ctx.fillStyle = "#141414";
+      ctx.strokeStyle = "#141414";
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      // Short upright deer tail
+      const tailBounce = Math.sin(phase * 1.3) * 1.1;
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(-8.6, -0.8);
+      ctx.quadraticCurveTo(-11.4, -2.5 + tailBounce * 0.4, -12, -4.6 + tailBounce);
+      ctx.stroke();
+
+      // Hind legs (slender bounding stride)
+      ctx.lineWidth = 1.75;
+      ctx.beginPath();
+      ctx.moveTo(-6.6, 1.2);
+      ctx.lineTo(-8.4 + counter * 4.5, 5.5);
+      ctx.lineTo(-9.6 + counter * 6.4, 9.4);
+      ctx.stroke();
+
+      ctx.globalAlpha = 0.65;
+      ctx.beginPath();
+      ctx.moveTo(-5.2, 1.3);
+      ctx.lineTo(-6.6 - counter * 4, 5.5);
+      ctx.lineTo(-7.2 - counter * 5.6, 9.4);
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+
+      // Front legs (gallop pair)
+      ctx.beginPath();
+      ctx.moveTo(6.2, 0.8);
+      ctx.lineTo(8.2 + stride * 4.8, 5.2);
+      ctx.lineTo(9.4 + stride * 6.8, 9.4);
+      ctx.stroke();
+
+      ctx.globalAlpha = 0.65;
+      ctx.beginPath();
+      ctx.moveTo(4.8, 1);
+      ctx.lineTo(6.2 - stride * 4.2, 5.4);
+      ctx.lineTo(7 - stride * 5.8, 9.4);
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+
+      // Slender stag torso, raised neck & head
+      ctx.beginPath();
+      ctx.moveTo(-9.2, -0.5);
+      ctx.bezierCurveTo(-4.5, -2.8, 2.2, -2.6, 6.2, -2);
+      ctx.lineTo(9.5, -7.8);
+      ctx.lineTo(10.2, -9.6);
+      // Ear + slender muzzle
+      ctx.lineTo(11.4, -8.3);
+      ctx.lineTo(14.5, -7.4);
+      ctx.quadraticCurveTo(15, -6.5, 14.1, -6);
+      ctx.lineTo(11.6, -5.6);
+      ctx.quadraticCurveTo(9.8, 0.8, 6.5, 2);
+      ctx.bezierCurveTo(1.2, 2.6, -4.8, 2.2, -8.8, 1.6);
+      ctx.closePath();
+      ctx.fill();
+
+      // Delicate branching antlers
+      ctx.lineWidth = 1.05;
+      ctx.beginPath();
+      ctx.moveTo(10.1, -9);
+      ctx.lineTo(8.9, -13.2);
+      ctx.moveTo(9.4, -11.4);
+      ctx.lineTo(11.2, -13.1);
+      ctx.moveTo(10.7, -8.8);
+      ctx.lineTo(11.8, -12.4);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    function render(now) {
+      const dt = lastTime ? Math.min(32, now - lastTime) : 16;
+      lastTime = now;
+
+      if (!prefersReducedMotion) {
+        scroll += dt * 0.055;
+        legPhase += dt * 0.013;
+      }
+
+      ctx.clearRect(0, 0, width, height);
+
+      // Soft gradient hill backdrop underneath middle ridge
+      ctx.beginPath();
+      const midOffset = scroll * 0.52;
+      ctx.moveTo(0, getMidRidgeY(midOffset));
+      for (let x = 16; x <= width + 16; x += 16) {
+        ctx.lineTo(x, getMidRidgeY(x + midOffset));
+      }
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      const hillGrad = ctx.createLinearGradient(0, height * 0.3, 0, height);
+      hillGrad.addColorStop(0, "rgba(215, 221, 234, 0.35)");
+      hillGrad.addColorStop(1, "rgba(205, 212, 228, 0.7)");
+      ctx.fillStyle = hillGrad;
+      ctx.fill();
+
+      // Drifting dotted sky particles
+      for (let i = 0; i < skyParticles.length; i += 1) {
+        const p = skyParticles[i];
+        if (!prefersReducedMotion) {
+          p.x += p.vx * (dt * 0.06);
+          p.y += p.vy * (dt * 0.06);
+          p.twinkle += dt * 0.0025;
+          if (p.x < -4) p.x = width + 4;
+          if (p.y > height * 0.72) {
+            p.y = -3;
+            p.x = Math.random() * width;
+          }
+        }
+        const alpha = 0.25 + Math.abs(Math.sin(p.twinkle)) * 0.45;
+        ctx.fillStyle = p.isLime
+          ? `rgba(148, 192, 34, ${(alpha * 0.9).toFixed(3)})`
+          : `rgba(122, 130, 148, ${alpha.toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Far & mid triangular dotted mountain contours
+      const backOffset = scroll * 0.22;
+      drawDottedRidge(getBackRidgeY, backOffset, 6, 0.9, "rgba(120, 128, 148, 0.28)");
+      drawDottedRidge(getMidRidgeY, midOffset, 5.5, 1, "rgba(92, 100, 118, 0.42)");
+
+      // Wireframe pine trees along back, mid, and foreground triangular ridges
+      const drawRidgeTrees = (getY, offset, gap, baseScale, color) => {
+        const firstIdx = Math.floor((offset - 40) / gap);
+        const lastIdx = Math.ceil((offset + width + 40) / gap);
+        for (let idx = firstIdx; idx <= lastIdx; idx += 1) {
+          const wx = idx * gap + ((Math.abs(idx * 53) % 44));
+          const sx = wx - offset;
+          const sy = getY(wx);
+          const scale = baseScale * (0.82 + (Math.abs(idx * 17) % 5) * 0.1);
+          drawPineTree(sx, sy, scale, color);
+        }
+      };
+
+      drawRidgeTrees(getBackRidgeY, backOffset, 195, 0.56, "rgba(110, 118, 138, 0.3)");
+      drawRidgeTrees(getMidRidgeY, midOffset, 148, 0.8, "rgba(76, 84, 102, 0.48)");
+
+      // Foreground dotted particle road + foreground wireframe pines
+      const trailStep = 5.5;
+      const trailStart = Math.floor(scroll / trailStep) * trailStep - scroll;
+      for (let x = trailStart; x <= width + trailStep; x += trailStep) {
+        const y = getTrailY(x + scroll);
+        ctx.fillStyle = "rgba(20, 20, 20, 0.54)";
+        ctx.beginPath();
+        ctx.arc(x, y, 1.25, 0, Math.PI * 2);
+        ctx.fill();
+
+        if (Math.round((x + scroll) / trailStep) % 3 === 0) {
+          ctx.fillStyle = "rgba(92, 100, 118, 0.22)";
+          ctx.beginPath();
+          ctx.arc(x + 2, y + 5.5, 0.85, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      drawRidgeTrees(getTrailY, scroll, 220, 1.05, "rgba(38, 42, 52, 0.68)");
+
+      // Climbing & running stag anchored on the triangular hillside road
+      const dogX = Math.min(260, Math.max(76, width * 0.22));
+      const dogWorldX = dogX + scroll;
+      const dogY = getTrailY(dogWorldX);
+      const yLeft = getTrailY(dogWorldX - 4);
+      const yRight = getTrailY(dogWorldX + 4);
+      const slopeAngle = Math.atan2(yRight - yLeft, 8) * 1.35;
+
+      // Subtle kicked-up dotted paw dust while running/climbing uphill
+      if (!prefersReducedMotion && Math.random() < (slopeAngle < -0.08 ? 0.55 : 0.25)) {
+        pawDust.push({
+          x: dogX - 8,
+          y: dogY - 1,
+          vx: -0.9 - Math.random() * 0.8,
+          vy: -0.35 - Math.random() * 0.5,
+          life: 1,
+          r: 0.9 + Math.random() * 0.7
+        });
+      }
+
+      for (let i = pawDust.length - 1; i >= 0; i -= 1) {
+        const d = pawDust[i];
+        d.x += d.vx;
+        d.y += d.vy;
+        d.life -= 0.04;
+        if (d.life <= 0) {
+          pawDust.splice(i, 1);
+          continue;
+        }
+        ctx.fillStyle = `rgba(20, 20, 20, ${(d.life * 0.35).toFixed(3)})`;
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      drawClimbingStag(dogX, dogY, slopeAngle, legPhase);
+
+      if (!prefersReducedMotion && isVisible) {
+        rafId = window.requestAnimationFrame(render);
+      } else {
+        rafId = 0;
+      }
+    }
+
+    function start() {
+      if (!rafId && isVisible && !prefersReducedMotion) {
+        lastTime = 0;
+        rafId = window.requestAnimationFrame(render);
+      }
+    }
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            isVisible = entry.isIntersecting;
+            if (isVisible) {
+              start();
+            } else if (rafId) {
+              window.cancelAnimationFrame(rafId);
+              rafId = 0;
+            }
+          });
+        },
+        { threshold: 0.02 }
+      );
+      observer.observe(canvas);
+    }
+
+    window.addEventListener("resize", () => {
+      resize();
+      if (prefersReducedMotion || !isVisible) {
+        render(performance.now());
+      }
+    });
+
+    resize();
+    render(performance.now());
+  }
+
   initHeroDots();
+  initHeadingReveal();
   initScrollTextReveal();
   initShowcaseOdometer();
   initServicesHoverAccordion();
   initWhyChooseMeHover();
+  initFooterTrail();
 })();
