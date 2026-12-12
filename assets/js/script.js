@@ -462,7 +462,7 @@
   function initHeadingReveal() {
     const headings = Array.from(
       document.querySelectorAll(
-        ".hero-name, .hero-role, .works-heading, .services-heading, .why-heading, .workflow-heading, .credentials-heading, .experience-heading, .cta-banner-heading, .footer-heading"
+        ".hero-name, .hero-role, .works-heading, .services-heading, .why-heading, .workflow-heading, .credentials-heading, .experience-heading, .cta-banner-heading, .footer-heading, .project-title, .other-projects-heading"
       )
     );
     if (!headings.length || prefersReducedMotion) {
@@ -657,14 +657,16 @@
       }
     }
 
-    function drawClimbingStag(x, y, angle, phase) {
+    function drawClimbingStag(x, y, angle, phase, scale = 1) {
       const stride = Math.sin(phase);
       const counter = Math.sin(phase + Math.PI * 0.85);
       const lift = Math.abs(Math.sin(phase)) * 2.1;
       const stretch = Math.cos(phase) * 0.045;
 
       ctx.save();
-      ctx.translate(x, y - 9.5 - lift);
+      ctx.translate(x, y);
+      ctx.scale(scale, scale);
+      ctx.translate(0, -9.5 - lift);
       ctx.rotate(angle);
       ctx.scale(1 + stretch, 1 - stretch * 0.4);
 
@@ -809,8 +811,10 @@
         }
       };
 
-      drawRidgeTrees(getBackRidgeY, backOffset, 195, 0.56, "rgba(110, 118, 138, 0.3)");
-      drawRidgeTrees(getMidRidgeY, midOffset, 148, 0.8, "rgba(76, 84, 102, 0.48)");
+      const mobileScale = width < 640 ? 0.84 : 1;
+
+      drawRidgeTrees(getBackRidgeY, backOffset, 195, 0.56 * mobileScale, "rgba(110, 118, 138, 0.3)");
+      drawRidgeTrees(getMidRidgeY, midOffset, 148, 0.8 * mobileScale, "rgba(76, 84, 102, 0.48)");
 
       // Foreground dotted particle road + foreground wireframe pines
       const trailStep = 5.5;
@@ -830,10 +834,10 @@
         }
       }
 
-      drawRidgeTrees(getTrailY, scroll, 220, 1.05, "rgba(38, 42, 52, 0.68)");
+      drawRidgeTrees(getTrailY, scroll, 220, 1.05 * mobileScale, "rgba(38, 42, 52, 0.68)");
 
       // Climbing & running stag anchored on the triangular hillside road
-      const dogX = Math.min(260, Math.max(76, width * 0.22));
+      const dogX = Math.min(240, Math.max(58, width * 0.2));
       const dogWorldX = dogX + scroll;
       const dogY = getTrailY(dogWorldX);
       const yLeft = getTrailY(dogWorldX - 4);
@@ -867,7 +871,7 @@
         ctx.fill();
       }
 
-      drawClimbingStag(dogX, dogY, slopeAngle, legPhase);
+      drawClimbingStag(dogX, dogY, slopeAngle, legPhase, mobileScale);
 
       if (!prefersReducedMotion && isVisible) {
         rafId = window.requestAnimationFrame(render);
@@ -912,11 +916,54 @@
     render(performance.now());
   }
 
+  /**
+   * Staggered scroll-in reveal for the Work Experience rows.
+   */
+  function initExperienceReveal() {
+    const list = document.querySelector(".experience-list");
+    if (!list || prefersReducedMotion) {
+      return;
+    }
+
+    const items = Array.from(list.querySelectorAll(".experience-item"));
+    if (!items.length) {
+      return;
+    }
+
+    items.forEach((item, index) => {
+      item.style.setProperty("--exp-delay", `${index * 90}ms`);
+    });
+
+    list.classList.add("is-scroll-ready");
+
+    const revealList = () => {
+      list.classList.add("is-revealed");
+    };
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              revealList();
+              observer.disconnect();
+            }
+          });
+        },
+        { threshold: 0.18 }
+      );
+      observer.observe(list);
+    } else {
+      revealList();
+    }
+  }
+
   initHeroDots();
   initHeadingReveal();
   initScrollTextReveal();
   initShowcaseOdometer();
   initServicesHoverAccordion();
   initWhyChooseMeHover();
+  initExperienceReveal();
   initFooterTrail();
 })();

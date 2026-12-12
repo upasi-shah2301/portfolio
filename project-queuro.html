@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queuora &mdash; Social Media Scheduler App Development | Upasi Shah</title>
+  <meta name="description" content="Case study: Queuora social media scheduling app prototype featuring unified post composer, calendar, queue, drafts board, light/dark themes, and GSAP motion.">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/image/favicon.png">
+  <link rel="icon" type="image/webp" sizes="512x512" href="assets/image/favicon.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/image/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main">
+        <a href="index.html" class="logo" aria-label="Upasi Shah Home">
+          <img src="assets/image/upasi-logo.webp" alt="Upasi Shah Logo" title="Upasi Shah - Frontend Developer" width="66" height="60">
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Toggle navigation menu">
+        <label for="menu-toggle" class="menu-backdrop" aria-hidden="true"></label>
+
+        <nav class="nav" aria-label="Primary Navigation">
+          <div class="mobile-menu-header">
+            <a href="index.html" class="logo" aria-label="Upasi Shah Home">
+              <img src="assets/image/upasi-logo.webp" alt="Upasi Shah Logo" title="Upasi Shah - Frontend Developer" width="54" height="49">
+            </a>
+            <label for="menu-toggle" class="menu-close" aria-label="Close navigation menu">
+              <span class="close-line"></span>
+              <span class="close-line"></span>
+            </label>
+          </div>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#work" class="is-active">Work</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="index.html#services">Toolkit</a></li>
+            <li class="mobile-cta">
+              <a href="#contact" class="header-cta-link">
+                <span class="btn-roll" data-text="Let's talk"><span>Let's talk</span></span>
+                <span class="cta-arrow" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="header-cta-link">
+            <span class="btn-roll" data-text="Let's talk"><span>Let's talk</span></span>
+            <span class="cta-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+          <label for="menu-toggle" class="menu-toggle" aria-label="Open navigation menu">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero-section">
+      <div class="container">
+        <nav class="project-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" class="project-breadcrumb-link">Home</a>
+          <span class="project-breadcrumb-sep" aria-hidden="true">|</span>
+          <a href="index.html#work" class="project-breadcrumb-link is-current">Recent Work</a>
+        </nav>
+
+        <h1 class="project-title">Queuora &mdash; Social Media Scheduler App Development</h1>
+
+        <div class="project-intro-bar">
+          <p class="project-summary">
+            Plan posts once, publish everywhere: a scheduling app concept with a composer, calendar, queue, drafts board, and plain-language analytics for creators and small teams.
+          </p>
+          <div class="project-header-meta">
+            <div class="project-meta-pair">
+              <span class="project-meta-value">Social Media &amp; SaaS</span>
+              <span class="project-meta-label">Industry</span>
+            </div>
+            <div class="project-meta-pair">
+              <span class="project-meta-value">12/12/2026</span>
+              <span class="project-meta-label">Publish Date</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-hero-media project-hero-media--mockup project-hero-media--queuro">
+          <img src="assets/image/work-queuro.webp" alt="Queuora social media scheduler web app displayed on laptop and mobile" width="644" height="528">
+        </div>
+
+        <div class="project-spec-grid" aria-label="Project specifications">
+          <div class="project-spec-item">
+            <span class="project-spec-value">UI Design &middot; Frontend &middot; GSAP</span>
+            <span class="project-spec-label">Services</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-value project-swatch-row">
+              <span class="project-color-dot" style="background-color: #0f2a43;" aria-hidden="true"></span>
+              <span class="project-color-dot" style="background-color: #0e7c86;" aria-hidden="true"></span>
+              <span class="project-color-dot" style="background-color: #ffa45c;" aria-hidden="true"></span>
+              <span>#0F2A43 &middot; #0E7C86 &middot; #FFA45C</span>
+            </span>
+            <span class="project-spec-label">Blue Hour Palette</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-value">HTML &middot; CSS &middot; JS &middot; GSAP &middot; Python</span>
+            <span class="project-spec-label">Technology</span>
+          </div>
+          <div class="project-spec-item">
+            <span class="project-spec-value">Responsive Web (Light &amp; Dark)</span>
+            <span class="project-spec-label">Platform</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-details-section" aria-label="Project overview, challenges, features and outcomes">
+      <div class="container">
+        <div class="project-details-stack project-details-stack--wide">
+          <div class="project-detail-block">
+            <span class="project-detail-subhead">Project Overview &amp; Brand Identity</span>
+            <h2 class="project-detail-heading">Why Queuora: &ldquo;The Queue for the Right Hour&rdquo;</h2>
+            <div class="project-detail-prose">
+              <p>
+                Queuora is a social media scheduling web prototype built for solo creators, small shops, teams, and agencies managing several brands without a dedicated social media department. A user writes a post once, adapts it per network, drops it into a publishing queue, and reviews performance in plain language.
+              </p>
+              <p>
+                The name combines <strong>Queu-</strong> (a queue of posts waiting their turn) and <strong>-ora</strong> (hour / now), dressed in a calm &ldquo;Blue hour&rdquo; palette (#0F2A43 navy, #0E7C86 teal, #FFA45C apricot) with persistent light and dark themes, scroll animations, and letter-wave button motion across 16 responsive pages.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-detail-block">
+            <h2 class="project-detail-heading">Project Objectives</h2>
+            <ul class="project-detail-list">
+              <li>Write one core post and preview tailored formatting for each connected social channel before scheduling.</li>
+              <li>Display week and month views in a single unified calendar so empty schedule gaps are easy to spot early.</li>
+              <li>Automatically drop queued posts into the next open publishing slot and hold unfinished ideas on a drafts board.</li>
+              <li>Present reach, likes, comments, and follower changes in plain language alongside month-over-month comparisons.</li>
+              <li>Deliver consistent usability from smartphone to desktop across both light and dark themes.</li>
+            </ul>
+          </div>
+
+          <div class="project-split-grid" aria-label="Business challenges and solutions">
+            <div class="project-split-card">
+              <span class="project-detail-subhead">The Problem</span>
+              <h2 class="project-detail-heading">Business Challenges</h2>
+              <ul class="project-detail-list">
+                <li><strong>Repeated manual rewriting:</strong> Tailoring tone and length separately for each platform drains time small teams lack.</li>
+                <li><strong>Missed posting days:</strong> Publishing ad hoc stalls whenever daily client or shop work gets busy.</li>
+                <li><strong>Scattered visibility &amp; ideas:</strong> Without one calendar and drafts space, empty slots go unnoticed and post notes stay lost in chats.</li>
+                <li><strong>Hard-to-read stats:</strong> Disconnected raw numbers rarely tell small businesses what actually performed well.</li>
+              </ul>
+            </div>
+
+            <div class="project-split-card project-split-card--dark">
+              <span class="project-detail-subhead">The Architecture</span>
+              <h2 class="project-detail-heading">Our Solutions</h2>
+              <ul class="project-detail-list">
+                <li><strong>One Composer with Previews:</strong> Draft a post once and verify network-by-network previews before queuing.</li>
+                <li><strong>Unified Calendar &amp; Queue:</strong> Plan an entire week in one sitting and keep upcoming slots filled in exact order.</li>
+                <li><strong>Central Drafts Board:</strong> Capture rough post ideas anytime and promote them to the schedule when ready.</li>
+                <li><strong>Plain-Language Analytics:</strong> Compare reach, likes, comments, and followers directly against prior-month results.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-detail-block">
+            <span class="project-detail-subhead">Platform Modules</span>
+            <h2 class="project-detail-heading">Key Features &amp; Technology Stack</h2>
+            <div class="project-features-grid">
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Dashboard</h3>
+                <p class="project-feature-desc">Shows scheduled posts, drafts, total reach, connected channels, and the next outgoing queue item.</p>
+              </article>
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Composer</h3>
+                <p class="project-feature-desc">Single post editor with real-time formatting previews tailored for each selected social network.</p>
+              </article>
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Calendar</h3>
+                <p class="project-feature-desc">Plans weekly and monthly campaigns visually so gaps and cadence stay easy to manage.</p>
+              </article>
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Queue &amp; Drafts</h3>
+                <p class="project-feature-desc">Orders upcoming posts into publishing slots while keeping unfinished concepts organized on a drafts board.</p>
+              </article>
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Plain-Language Analytics</h3>
+                <p class="project-feature-desc">Breaks down reach and engagement alongside previous month figures without overwhelming jargon.</p>
+              </article>
+              <article class="project-feature-card">
+                <h3 class="project-feature-title">Channel Settings</h3>
+                <p class="project-feature-desc">Manages connected accounts across Instagram, LinkedIn, X, Facebook, and TikTok plus theme preference.</p>
+              </article>
+            </div>
+            <div class="project-tech-pills" aria-label="Technology stack">
+              <span class="project-tech-pill">HTML5 &amp; CSS3</span>
+              <span class="project-tech-pill">Vanilla JavaScript</span>
+              <span class="project-tech-pill">GSAP + ScrollTrigger</span>
+              <span class="project-tech-pill">Python (Static Page Generation)</span>
+              <span class="project-tech-pill">Figma Design Source</span>
+            </div>
+          </div>
+
+          <div class="project-detail-block">
+            <span class="project-detail-subhead">Prototype Build Outcomes</span>
+            <h2 class="project-detail-heading">Project Results &amp; Benefits</h2>
+            <div class="project-results-strip">
+              <div class="project-result-stat">
+                <p class="project-result-value">16 Pages</p>
+                <p class="project-result-label">Built across public website, sign-in &amp; app screens</p>
+              </div>
+              <div class="project-result-stat">
+                <p class="project-result-value">2 Themes</p>
+                <p class="project-result-label">Light &amp; dark mode with persisted user preference</p>
+              </div>
+              <div class="project-result-stat">
+                <p class="project-result-value">5 Channels</p>
+                <p class="project-result-label">Instagram, LinkedIn, X, Facebook &amp; TikTok workflows</p>
+              </div>
+              <div class="project-result-stat">
+                <p class="project-result-value">0 Flags</p>
+                <p class="project-result-label">Automated text contrast check passed across all 16 pages</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-gallery-section" aria-label="Project UI gallery">
+      <div class="container">
+        <div class="project-gallery-grid">
+          <div class="project-gallery-row project-gallery-row--top">
+            <figure class="project-gallery-card project-gallery-card--landscape">
+              <img src="assets/image/queuro-calendar.webp" alt="Queuora desktop dashboard showing weekly content calendar and scheduled channel posts" width="1152" height="864" loading="lazy">
+            </figure>
+            <figure class="project-gallery-card project-gallery-card--landscape">
+              <img src="assets/image/queuro-analytics.webp" alt="Queuora analytics browser screen with engagement charts and reach growth card" width="1152" height="864" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="project-gallery-row project-gallery-row--squares">
+            <figure class="project-gallery-card project-gallery-card--square">
+              <img src="assets/image/queuro-metrics.webp" alt="Queuora mobile post queue paired with scheduled posts and queue reliability cards" width="1024" height="1024" loading="lazy">
+            </figure>
+            <figure class="project-gallery-card project-gallery-card--square">
+              <img src="assets/image/queuro-mobile.webp" alt="Three Queuora mobile screens showing analytics, hero scheduler, and weekly queue" width="1024" height="1024" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="other-projects-section" aria-label="Other projects">
+      <div class="container">
+        <h2 class="other-projects-heading">Other projects</h2>
+
+        <div class="other-projects-grid other-projects-grid--three">
+          <a href="project-beechmont.html" class="other-project-card">
+            <div class="other-project-media">
+              <img src="assets/image/work-beechmont.webp" alt="Beechmont furniture e-commerce store displayed on laptop and mobile" width="644" height="528" loading="lazy">
+              <span class="other-project-view-badge" aria-hidden="true">View<br>Work</span>
+            </div>
+            <div class="other-project-meta">
+              <div class="other-project-top">
+                <h3 class="other-project-title">Beechmont Storefront</h3>
+                <span class="other-project-cat">Shopify &middot; Liquid</span>
+              </div>
+              <p class="other-project-client">Beechmont &mdash; Furniture E-Commerce</p>
+            </div>
+          </a>
+
+          <a href="project-quillmont.html" class="other-project-card">
+            <div class="other-project-media">
+              <img src="assets/image/work-quillmont.webp" alt="Quillmont financial planning and advisory website displayed on laptop and mobile" width="644" height="528" loading="lazy">
+              <span class="other-project-view-badge" aria-hidden="true">View<br>Work</span>
+            </div>
+            <div class="other-project-meta">
+              <div class="other-project-top">
+                <h3 class="other-project-title">Quillmont Advisory</h3>
+                <span class="other-project-cat">UI/UX &amp; Frontend</span>
+              </div>
+              <p class="other-project-client">Quillmont &mdash; Financial Planning Platform</p>
+            </div>
+          </a>
+
+          <a href="index.html#work" class="other-project-card">
+            <div class="other-project-media">
+              <img src="assets/image/work-5g-edge.webp" alt="5G and Edge Computing UI concept displayed on laptop" loading="lazy">
+              <span class="other-project-view-badge" aria-hidden="true">View<br>Work</span>
+            </div>
+            <div class="other-project-meta">
+              <div class="other-project-top">
+                <h3 class="other-project-title">5G &amp; Edge Computing</h3>
+                <span class="other-project-cat">Wearables &amp; UI</span>
+              </div>
+              <p class="other-project-client">EdgePulse &mdash; Low-Latency Concept</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner-section" aria-label="Call to action">
+      <div class="cta-banner-bg" aria-hidden="true">
+        <img src="assets/image/cta-architecture.webp" alt="">
+      </div>
+      <div class="container">
+        <div class="cta-banner-top">
+          <h2 class="cta-banner-heading">
+            Have a Design That Needs to Go Live?
+          </h2>
+          <p class="cta-banner-subtitle">
+            Whether it&rsquo;s a Figma-to-HTML build, a WordPress or Shopify theme, or GSAP animation, I&rsquo;d love to hear about it.
+          </p>
+          <a href="#contact" class="cta-banner-btn">
+            <span class="btn-roll" data-text="Start a Conversation"><span>Start a Conversation</span></span>
+            <span class="cta-banner-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="cta-highlights">
+          <p class="cta-highlight-title">
+            Modern Standards, Clean Code, Careful Detail
+          </p>
+          <div class="cta-highlight-stat">
+            <p class="cta-highlight-value">4+</p>
+            <p class="cta-highlight-label">Tech &amp; Agency Teams</p>
+          </div>
+          <div class="cta-highlight-stat">
+            <p class="cta-highlight-value">MSc</p>
+            <p class="cta-highlight-label">Computing &amp; Tech, London</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-lead">
+          <span class="footer-status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to new projects</span>
+          </span>
+          <h2 class="footer-heading">Let&rsquo;s Build Something Great</h2>
+          <p class="footer-subtitle">Have a project, collaboration or role in mind? Let&rsquo;s talk.</p>
+
+          <a href="mailto:upasishah1032@gmail.com" class="footer-cta-btn">
+            <span class="btn-roll" data-text="Write to Me"><span>Write to Me</span></span>
+            <span class="footer-cta-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="footer-aside">
+          <div class="footer-contacts">
+            <a href="tel:+919054112168" class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92V19.92C22.0011 20.483 21.7536 21.018 21.3218 21.3852C20.89 21.7525 20.3176 21.9154 19.75 21.83C16.6728 21.4956 13.717 20.4441 11.12 18.76C8.70382 17.2247 6.65533 15.1762 5.12 12.76C3.43 10.1512 2.37824 7.181 2.05 4.09C1.96472 3.5245 2.12661 2.9538 2.4919 2.5226C2.85719 2.0914 3.38956 1.8424 3.95 1.84H6.95C7.95986 1.8301 8.81729 2.5673 8.96 3.567C9.08662 4.5271 9.32145 5.4697 9.66 6.377C9.93454 7.1072 9.76007 7.9296 9.21 8.487L7.94 9.757C9.36355 12.2605 11.4365 14.3334 13.94 15.757L15.21 14.487C15.7674 13.9369 16.5898 13.7625 17.32 14.037C18.2273 14.3755 19.1699 14.6104 20.13 14.737C21.1407 14.881 21.8825 15.7544 21.86 16.777L22 16.92Z"/>
+                </svg>
+              </span>
+              <span class="footer-contact-text">
+                <span class="footer-contact-label">Call or WhatsApp</span>
+                <span class="footer-contact-value">+91 90541 12168</span>
+              </span>
+            </a>
+
+            <a href="mailto:upasishah1032@gmail.com" class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M3 7L12 13L21 7"/>
+                </svg>
+              </span>
+              <span class="footer-contact-text">
+                <span class="footer-contact-label">Email Me</span>
+                <span class="footer-contact-value">upasishah1032@gmail.com</span>
+              </span>
+            </a>
+
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 6L9 3L15 6L21 3V18L15 21L9 18L3 21V6Z"/>
+                  <path d="M9 3V18M15 6V21"/>
+                </svg>
+              </span>
+              <span class="footer-contact-text">
+                <span class="footer-contact-label">Based in</span>
+                <span class="footer-contact-value">Gujarat, India</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="footer-links" aria-label="Quick links">
+            <a href="https://www.linkedin.com/in/upasi-shah-222242172" target="_blank" rel="noopener noreferrer" class="footer-pill-link"><span class="btn-roll" data-text="LinkedIn"><span>LinkedIn</span></span></a>
+            <a href="https://github.com/upasi-shah" target="_blank" rel="noopener noreferrer" class="footer-pill-link"><span class="btn-roll" data-text="GitHub"><span>GitHub</span></span></a>
+            <a href="index.html#services" class="footer-pill-link"><span class="btn-roll" data-text="WordPress"><span>WordPress</span></span></a>
+            <a href="mailto:upasishah1032@gmail.com?subject=Resume%20Request%20-%20Upasi%20Shah" class="footer-pill-link"><span class="btn-roll" data-text="Download Resume"><span>Download Resume</span></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-landscape" aria-hidden="true">
+      <canvas class="footer-trail-canvas"></canvas>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
