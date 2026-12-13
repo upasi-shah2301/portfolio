@@ -958,6 +958,90 @@
     }
   }
 
+  /**
+   * Handle sticky header elevation, automatic mobile drawer closing on link/Escape,
+   * and scroll-spy active nav states across sections.
+   */
+  function initHeader() {
+    const header = document.querySelector(".site-header");
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = Array.from(document.querySelectorAll(".header-main .nav ul li a"));
+
+    if (header) {
+      const syncScrollState = () => {
+        header.classList.toggle("is-scrolled", window.scrollY > 12);
+      };
+      syncScrollState();
+      window.addEventListener("scroll", syncScrollState, { passive: true });
+    }
+
+    if (menuToggle) {
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          menuToggle.checked = false;
+        });
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menuToggle.checked) {
+          menuToggle.checked = false;
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 767 && menuToggle.checked) {
+          menuToggle.checked = false;
+        }
+      });
+    }
+
+    const sectionPairs = navLinks
+      .map((link) => {
+        const href = link.getAttribute("href") || "";
+        if (!href.startsWith("#") || href.length < 2) {
+          return null;
+        }
+        const target = document.getElementById(href.slice(1));
+        return target ? { link, target } : null;
+      })
+      .filter(Boolean);
+
+    if (sectionPairs.length && "IntersectionObserver" in window) {
+      const visibleMap = new Map();
+      const setActive = (activeLink) => {
+        navLinks.forEach((l) => {
+          if (!l.classList.contains("header-cta-link")) {
+            l.classList.toggle("is-active", l === activeLink);
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            visibleMap.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0);
+          });
+          let best = null;
+          let bestRatio = 0;
+          sectionPairs.forEach((pair) => {
+            const ratio = visibleMap.get(pair.target) || 0;
+            if (ratio > bestRatio) {
+              bestRatio = ratio;
+              best = pair.link;
+            }
+          });
+          if (best) {
+            setActive(best);
+          }
+        },
+        { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.25, 0.5, 0.75] }
+      );
+
+      sectionPairs.forEach((pair) => observer.observe(pair.target));
+    }
+  }
+
+  initHeader();
   initHeroDots();
   initHeadingReveal();
   initScrollTextReveal();
