@@ -1,0 +1,12 @@
+/* Project UI shots built in HTML and CSS. One unit (--u) is one pixel of the original artboard. */
+.uis-card-wrap { container-type: inline-size; position: relative; }
+.uis { position: absolute; inset: 0; overflow: hidden; text-align: left; letter-spacing: 0; line-height: 1.2; transition: transform 0.55s ease; }
+.uis-card-wrap:hover .uis { transform: scale(1.03); }
+.uis div { position: absolute; box-sizing: border-box; }
+.uis .uis-t { white-space: nowrap; }
+.uis .uis-center { text-align: center; }
+.uis--l765 { --u: calc(100cqw / 765); }
+.uis--s547 { --u: calc(100cqw / 547); }
+.uis .uis-box { background-repeat: no-repeat; }
+.uis .uis-pill { display: flex; align-items: center; justify-content: center; white-space: nowrap; border-radius: calc(var(--u) * 40); font-weight: 500; }
+.uis--w644 { --u: calc(100cqw / 644); }

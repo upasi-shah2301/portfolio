@@ -1049,5 +1049,37 @@
   initServicesHoverAccordion();
   initWhyChooseMeHover();
   initExperienceReveal();
+
+  // About section: auto-sliding project previews
+  if (window.Swiper && document.querySelector(".about-gallery")) {
+    new window.Swiper(".about-gallery", {
+      slidesPerView: 1.25,
+      spaceBetween: 12,
+      loop: true,
+      speed: prefersReducedMotion ? 0 : 800,
+      grabCursor: true,
+      autoplay: prefersReducedMotion ? false : { delay: 2500, disableOnInteraction: false },
+      keyboard: { enabled: true, onlyInViewport: true },
+      breakpoints: {
+        480: { slidesPerView: 2, spaceBetween: 14 },
+        1200: { slidesPerView: 2, spaceBetween: 24 },
+      },
+    });
+  }
+
+  // Visitors who ask for less motion get a paused video with controls
+  if (prefersReducedMotion) {
+    // The showcase card is a link, so its video just holds the poster frame
+    document.querySelectorAll(".showcase-video").forEach((video) => {
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.load();
+    });
+    document.querySelectorAll(".experience-video").forEach((video) => {
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.controls = true;
+    });
+  }
   initFooterTrail();
 })();

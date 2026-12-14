@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Upasi Shah | Frontend Developer &amp; Figma-to-Code Specialist</title>
   <meta name="description" content="Upasi Shah is a frontend developer in Gujarat, India, building fast, responsive websites from Figma with HTML, CSS, JavaScript, GSAP, WordPress and Shopify.">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/image/favicon.png">
   <link rel="icon" type="image/webp" sizes="512x512" href="assets/image/favicon.webp">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/image/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/ui-shots.css">
 </head>
 <body>
   <header class="site-header">
@@ -92,7 +93,7 @@
           <div class="hero-card-wrap">
             <div class="hero-profile-card">
               <div class="hero-image-box">
-                <img src="assets/image/upasi-hero.webp" alt="Upasi Shah - Frontend Developer">
+                <img src="assets/image/upasi-hero.webp" alt="3D illustration of Upasi Shah, frontend developer, working on a laptop" width="1200" height="1600">
                 <div class="hero-socials" aria-label="Social links">
                   <a href="https://www.linkedin.com/in/upasi-shah-222242172" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -223,8 +224,8 @@
         <div class="about-grid">
           <div class="about-content">
             <h2 class="about-heading" data-scroll-reveal>
-              I&rsquo;m Upasi, a frontend developer who brings Figma designs
-              <span class="about-heading-muted">to life as fast, polished websites people enjoy using.</span>
+              I&rsquo;m Upasi, and I care about the details between Figma and the browser:
+              <span class="about-heading-muted">spacing, motion and how every screen feels in your hand.</span>
             </h2>
 
             <div class="about-contacts">
@@ -266,12 +267,28 @@
             </a>
           </div>
 
-          <div class="about-gallery">
-            <div class="about-card">
-              <img src="assets/image/about-mockup-tablet.webp" alt="Responsive tablet interface showcase">
-            </div>
-            <div class="about-card">
-              <img src="assets/image/about-mockup-laptop.webp" alt="Editorial web design laptop showcase">
+          <div class="about-gallery swiper" aria-label="Project previews">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="about-card">
+                  <img src="assets/image/about-quillmont-phone.webp" alt="Quillmont mobile home page on a phone standing on a stone plinth" width="597" height="800">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="about-card">
+                  <img src="assets/image/about-queuora-tablet.webp" alt="Queuora content calendar on a tablet leaning against a ribbed wall" width="597" height="800">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="about-card">
+                  <img src="assets/image/about-beechmont-laptop.webp" alt="Beechmont furniture catalog on a laptop" width="597" height="800">
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="about-card">
+                  <img src="assets/image/about-beechmont-desktop.webp" alt="Beechmont shop-the-look living room on a desktop monitor" width="597" height="800">
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -287,12 +304,9 @@
 
         <div class="showcase-bottom">
           <a href="#work" class="showcase-media-card" aria-label="View interactive frontend showcase and projects">
-            <img src="assets/image/showcase-preview.webp" alt="Code editor and responsive dark web UI preview">
-            <span class="showcase-play-btn" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M8 5.14V19.14L19 12.14L8 5.14Z"/>
-              </svg>
-            </span>
+            <video class="showcase-video" autoplay muted loop playsinline preload="metadata" width="1280" height="800" poster="assets/image/showcase-poster.webp" aria-hidden="true">
+              <source src="assets/video/showcase.mp4" type="video/mp4">
+            </video>
           </a>
 
           <div class="showcase-stats">
@@ -326,23 +340,106 @@
 
         <div class="works-grid">
           <article class="work-card">
-            <div class="work-media">
-              <img src="assets/image/work-5g-edge.webp" alt="5G and Edge Computing UI concept displayed on laptop">
-            </div>
+            <a href="project-acies.html" class="work-media uis-card-wrap" aria-label="Acies International private security website displayed on laptop and mobile">
+              <div class="uis uis--w644" aria-hidden="true">
+                <div style="left:0;top:calc(var(--u)*-22.5);width:100%;height:calc(var(--u)*528);"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:#292620;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:repeating-linear-gradient(90deg,transparent 0 calc(var(--u)*84),rgba(255,255,255,.07) 0 calc(var(--u)*85)),repeating-linear-gradient(transparent 0 calc(var(--u)*92),rgba(255,255,255,.07) 0 calc(var(--u)*93));border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*40);top:calc(var(--u)*38);width:calc(var(--u)*28);height:calc(var(--u)*28);background:#f9f4e6;border-radius:calc(var(--u)*0);border-radius:50% 50% 12% 50%;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*45.04);top:calc(var(--u)*49.76);width:calc(var(--u)*8.96);height:calc(var(--u)*17.36);background:#292620;border-radius:calc(var(--u)*5.6000000000000005);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*44);font-size:calc(var(--u)*17);color:#f9f4e6;font-weight:400;"><b>Acies</b><span style="font-weight:300">International</span></div>
+                <div class="uis-pill" style="left:calc(var(--u)*396);top:calc(var(--u)*40);width:calc(var(--u)*208);height:calc(var(--u)*34);background:#f9f4e6;color:#292620;font-size:calc(var(--u)*12.5);font-weight:500;border-radius:calc(var(--u)*0);letter-spacing:.2em;">PRIVATE SECURITY</div>
+                <div class="uis-box" style="left:calc(var(--u)*78);top:calc(var(--u)*150);width:calc(var(--u)*500);height:calc(var(--u)*324);background:#12141c;border-radius:calc(var(--u)*14);border:calc(var(--u)*1) solid #6b6f7a;"><div class="uis-box" style="left:calc(var(--u)*12);top:calc(var(--u)*12);width:calc(var(--u)*474);height:calc(var(--u)*298);background:#f9f4e6;border-radius:calc(var(--u)*2);overflow:hidden;"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*474);height:calc(var(--u)*22);background:#292620;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*52);top:calc(var(--u)*5);width:calc(var(--u)*11);height:calc(var(--u)*11);background:#f9f4e6;border-radius:calc(var(--u)*0);border-radius:50% 50% 12% 50%;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*53.98);top:calc(var(--u)*9.620000000000001);width:calc(var(--u)*3.52);height:calc(var(--u)*6.82);background:#292620;border-radius:calc(var(--u)*2.2);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*146);top:calc(var(--u)*8);font-size:calc(var(--u)*4.5);color:#f9f4e6;font-weight:400;">Executive Protection</div>
+                <div class="uis-t" style="left:calc(var(--u)*208);top:calc(var(--u)*8);font-size:calc(var(--u)*4.5);color:#f9f4e6;font-weight:400;">Strategic Intelligence</div>
+                <div class="uis-t" style="left:calc(var(--u)*272);top:calc(var(--u)*8);font-size:calc(var(--u)*4.5);color:#f9f4e6;font-weight:400;">Global Operations</div>
+                <div class="uis-t" style="left:calc(var(--u)*330);top:calc(var(--u)*8);font-size:calc(var(--u)*4.5);color:#f9f4e6;font-weight:400;">About Us</div>
+                <div class="uis-t" style="left:calc(var(--u)*368);top:calc(var(--u)*8);font-size:calc(var(--u)*4.5);color:#f9f4e6;font-weight:400;">FAQ</div>
+                <div class="uis-pill" style="left:calc(var(--u)*398);top:calc(var(--u)*0);width:calc(var(--u)*76);height:calc(var(--u)*22);background:#f9f4e6;color:#292620;font-size:calc(var(--u)*4.5);font-weight:500;border-radius:calc(var(--u)*0);">Protection starts here</div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*22);width:calc(var(--u)*474);height:calc(var(--u)*192);background:url(assets/image/ui/ac-car.webp) center/cover;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*22);width:calc(var(--u)*474);height:calc(var(--u)*192);background:linear-gradient(90deg,rgba(24,20,14,.65),rgba(24,20,14,.1) 60%,transparent);border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*42);top:calc(var(--u)*92);font-size:calc(var(--u)*9);color:#fff;font-weight:400;"><b>Acies</b><span style="opacity:.5">International</span></div>
+                <div class="uis-t" style="left:calc(var(--u)*42);top:calc(var(--u)*112);font-size:calc(var(--u)*22);color:#fff;font-weight:300;line-height:1.22;">Protection built<br>around your world</div>
+                <div class="uis-pill" style="left:calc(var(--u)*42);top:calc(var(--u)*180);width:calc(var(--u)*70);height:calc(var(--u)*16);background:#f9f4e6;color:#292620;font-size:calc(var(--u)*5);font-weight:500;border-radius:calc(var(--u)*0);">Protection starts here</div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*214);width:calc(var(--u)*474);height:calc(var(--u)*84);background:#f9f4e6;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-pill" style="left:calc(var(--u)*205);top:calc(var(--u)*237);width:calc(var(--u)*64);height:calc(var(--u)*13);background:#292620;color:#f9f4e6;font-size:calc(var(--u)*4.5);font-weight:500;border-radius:calc(var(--u)*0);letter-spacing:.15em;">ABOUT ACIES</div>
+                <div class="uis-center" style="left:calc(var(--u)*0);top:calc(var(--u)*259);width:calc(var(--u)*474);font-size:calc(var(--u)*8.5);line-height:1.45;color:#8a8579;font-weight:300;">Intelligent protection, shaped around you. We<br>combine global experience with personal service,<br>so you can live and work with confidence.</div></div></div>
+                <div class="uis-box" style="left:calc(var(--u)*38);top:calc(var(--u)*473);width:calc(var(--u)*582);height:calc(var(--u)*17);background:linear-gradient(#e6e9ef,#a7adba);border-radius:calc(var(--u)*3);border-radius:calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*20) calc(var(--u)*20);box-shadow:0 calc(var(--u)*14) calc(var(--u)*22) rgba(0,0,0,.2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*288);top:calc(var(--u)*473);width:calc(var(--u)*80);height:calc(var(--u)*6);background:#9aa0ad;border-radius:calc(var(--u)*0);border-radius:0 0 calc(var(--u)*8) calc(var(--u)*8);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*480);top:calc(var(--u)*236);width:calc(var(--u)*126);height:calc(var(--u)*264);background:#0b0d10;border-radius:calc(var(--u)*29);border:calc(var(--u)*2) solid #9a968f;box-shadow:0 calc(var(--u)*20) calc(var(--u)*34) rgba(0,0,0,.32);transform:rotate(0deg);"><div class="uis-box" style="left:calc(var(--u)*5);top:calc(var(--u)*5);width:calc(var(--u)*116);height:calc(var(--u)*254);background:#292620;border-radius:calc(var(--u)*24);overflow:hidden;"><div class="uis-t" style="left:calc(var(--u)*22);top:calc(var(--u)*9);font-size:calc(var(--u)*7.5);color:#fff;font-weight:700;">9:41</div>
+                <div class="uis-pill" style="left:calc(var(--u)*33.0);top:calc(var(--u)*7);width:calc(var(--u)*48);height:calc(var(--u)*13);background:#000;color:#fff;font-size:calc(var(--u)*10);font-weight:500;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*84);top:calc(var(--u)*11);width:calc(var(--u)*22);height:calc(var(--u)*6);background:#fff;border-radius:calc(var(--u)*2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*116);height:calc(var(--u)*270);background:url(assets/image/ui/ac-car.webp) 72% center/cover;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*116);height:calc(var(--u)*270);background:linear-gradient(to top,rgba(10,9,7,.8),rgba(10,9,7,.15) 60%);border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*116);height:calc(var(--u)*48);background:#292620;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*17);top:calc(var(--u)*8);font-size:calc(var(--u)*6);color:#fff;font-weight:700;">9:41</div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*25);width:calc(var(--u)*14);height:calc(var(--u)*14);background:#f9f4e6;border-radius:calc(var(--u)*0);border-radius:50% 50% 12% 50%;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*13.52);top:calc(var(--u)*30.88);width:calc(var(--u)*4.48);height:calc(var(--u)*8.68);background:#292620;border-radius:calc(var(--u)*2.8000000000000003);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*94);top:calc(var(--u)*25);font-size:calc(var(--u)*11);color:#f9f4e6;font-weight:400;">&#8801;</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*108);font-size:calc(var(--u)*6);color:#fff;font-weight:400;"><b>Acies</b><span style="opacity:.5">International</span></div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*135);font-size:calc(var(--u)*14);color:#fff;font-weight:300;line-height:1.2;">Protection<br>built<br>around<br>your world</div>
+                <div class="uis-pill" style="left:calc(var(--u)*10);top:calc(var(--u)*215);width:calc(var(--u)*68);height:calc(var(--u)*14);background:#f9f4e6;color:#292620;font-size:calc(var(--u)*4.5);font-weight:500;border-radius:calc(var(--u)*0);">Protection starts here</div></div></div></div>
+              </div>
+            </a>
             <div class="work-body">
               <div class="work-title-row">
-                <h3 class="work-title">5G &amp; Edge Computing</h3>
-                <span class="work-tag">Wearables &amp; UI</span>
+                <h3 class="work-title"><a href="project-acies.html">Acies International</a></h3>
+                <span class="work-tag">WordPress &middot; GSAP</span>
               </div>
               <p class="work-desc">
-                A research-led UI concept showing how edge computing works with 5G to bring low-latency processing and storage closer to wearable devices.
+                A WordPress site for a Dutch private security company, with clear service pages and a confidential enquiry form.
               </p>
             </div>
           </article>
 
           <article class="work-card">
-            <a href="project-beechmont.html" class="work-media">
-              <img src="assets/image/work-beechmont.webp" alt="Beechmont furniture e-commerce store displayed on laptop and mobile" width="644" height="528">
+            <a href="project-beechmont.html" class="work-media uis-card-wrap" aria-label="Beechmont furniture e-commerce store displayed on laptop and mobile">
+              <div class="uis uis--w644" aria-hidden="true">
+                <div style="left:0;top:calc(var(--u)*-22.5);width:100%;height:calc(var(--u)*528);"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:#e1dcd4;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*430);top:calc(var(--u)*0);width:calc(var(--u)*214);height:calc(var(--u)*140);background:#d0d2c4;border-radius:calc(var(--u)*0);border-radius:0 0 0 calc(var(--u)*26);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*420);width:calc(var(--u)*644);height:calc(var(--u)*108);background:#eeebe6;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*42);top:calc(var(--u)*44);width:calc(var(--u)*17);height:calc(var(--u)*21.25);background:#5c6049;border-radius:calc(var(--u)*0);border-radius:calc(var(--u)*17) 0;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*68);top:calc(var(--u)*47);font-size:calc(var(--u)*17);color:#1f211c;font-weight:600;letter-spacing:.14em;">BEECHMONT</div>
+                <div class="uis-pill" style="left:calc(var(--u)*442);top:calc(var(--u)*38);width:calc(var(--u)*162);height:calc(var(--u)*34);background:#5c6049;color:#fff;font-size:calc(var(--u)*12.5);font-weight:500;border-radius:calc(var(--u)*40);">Furniture e-commerce</div>
+                <div class="uis-box" style="left:calc(var(--u)*78);top:calc(var(--u)*150);width:calc(var(--u)*500);height:calc(var(--u)*324);background:#12141c;border-radius:calc(var(--u)*14);border:calc(var(--u)*1) solid #6b6f7a;"><div class="uis-box" style="left:calc(var(--u)*12);top:calc(var(--u)*12);width:calc(var(--u)*474);height:calc(var(--u)*298);background:#fff;border-radius:calc(var(--u)*2);overflow:hidden;"><div class="uis-box" style="left:calc(var(--u)*37);top:calc(var(--u)*8);width:calc(var(--u)*6);height:calc(var(--u)*7.5);background:#5c6049;border-radius:calc(var(--u)*0);border-radius:calc(var(--u)*6) 0;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*47);top:calc(var(--u)*9);font-size:calc(var(--u)*6);color:#1f211c;font-weight:600;letter-spacing:.14em;">BEECHMONT</div>
+                <div class="uis-t" style="left:calc(var(--u)*144);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">Home</div>
+                <div class="uis-t" style="left:calc(var(--u)*166);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">Shop</div>
+                <div class="uis-t" style="left:calc(var(--u)*187);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">Collections</div>
+                <div class="uis-t" style="left:calc(var(--u)*227);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">Journal</div>
+                <div class="uis-t" style="left:calc(var(--u)*253);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">About</div>
+                <div class="uis-t" style="left:calc(var(--u)*276);top:calc(var(--u)*9);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:400;">Contact</div>
+                <div class="uis-pill" style="left:calc(var(--u)*326);top:calc(var(--u)*6);width:calc(var(--u)*70);height:calc(var(--u)*12);background:#e1dcd4;color:#555;font-size:calc(var(--u)*4.5);font-weight:500;">Search furniture</div>
+                <div class="uis-t" style="left:calc(var(--u)*404);top:calc(var(--u)*7);font-size:calc(var(--u)*8);color:#1f211c;font-weight:400;">&#9825;&nbsp; &#9744;&nbsp; &#9786;</div>
+                <div class="uis-box" style="left:calc(var(--u)*4);top:calc(var(--u)*24);width:calc(var(--u)*466);height:calc(var(--u)*212);background:#e1dcd4;border-radius:calc(var(--u)*7);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*228);top:calc(var(--u)*26);width:calc(var(--u)*186);height:calc(var(--u)*186);background:url(assets/image/ui/bm-chair.webp) center/cover;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*40);top:calc(var(--u)*58);font-size:calc(var(--u)*19);color:#1f211c;font-weight:600;line-height:1.15;">Warm rooms,<br>&ndash; made to last</div>
+                <div class="uis-t" style="left:calc(var(--u)*40);top:calc(var(--u)*108);font-size:calc(var(--u)*5.4);color:#555;font-weight:400;line-height:1.6;">Small-batch furniture in solid oak, walnut and soft<br>woven fabrics. Fairly priced, delivered to your door,<br>and built to be loved for decades.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*40);top:calc(var(--u)*137);width:calc(var(--u)*57);height:calc(var(--u)*14);background:#5c6049;color:#fff;font-size:calc(var(--u)*4.6);font-weight:500;">Shop the collection &#8594;</div>
+                <div class="uis-box" style="left:calc(var(--u)*40);top:calc(var(--u)*168);width:calc(var(--u)*68);height:calc(var(--u)*32);background:#fff;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*43);top:calc(var(--u)*171);width:calc(var(--u)*26);height:calc(var(--u)*26);background:url(assets/image/ui/bm-armchair.webp) center/cover;border-radius:calc(var(--u)*3);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*174);font-size:calc(var(--u)*4.6);color:#1f211c;font-weight:500;line-height:1.2;">Linden Tufted<br>Armchair</div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*189);font-size:calc(var(--u)*4.6);color:#444;font-weight:400;">From <b>$549</b></div>
+                <div class="uis-box" style="left:calc(var(--u)*113);top:calc(var(--u)*168);width:calc(var(--u)*68);height:calc(var(--u)*32);background:#fff;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*116);top:calc(var(--u)*171);width:calc(var(--u)*26);height:calc(var(--u)*26);background:url(assets/image/ui/bm-table.webp) center/cover;border-radius:calc(var(--u)*3);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*145);top:calc(var(--u)*174);font-size:calc(var(--u)*4.6);color:#1f211c;font-weight:500;line-height:1.2;">Marlo Walnut<br>Side Table</div>
+                <div class="uis-t" style="left:calc(var(--u)*145);top:calc(var(--u)*189);font-size:calc(var(--u)*4.6);color:#444;font-weight:400;">From <b>$329</b></div>
+                <div class="uis-t" style="left:calc(var(--u)*38);top:calc(var(--u)*265);font-size:calc(var(--u)*11);color:#1f211c;font-weight:600;">Pieces for every corner</div></div></div>
+                <div class="uis-box" style="left:calc(var(--u)*38);top:calc(var(--u)*473);width:calc(var(--u)*582);height:calc(var(--u)*17);background:linear-gradient(#e6e9ef,#a7adba);border-radius:calc(var(--u)*3);border-radius:calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*20) calc(var(--u)*20);box-shadow:0 calc(var(--u)*14) calc(var(--u)*22) rgba(0,0,0,.2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*288);top:calc(var(--u)*473);width:calc(var(--u)*80);height:calc(var(--u)*6);background:#9aa0ad;border-radius:calc(var(--u)*0);border-radius:0 0 calc(var(--u)*8) calc(var(--u)*8);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*480);top:calc(var(--u)*236);width:calc(var(--u)*126);height:calc(var(--u)*264);background:#0b0d10;border-radius:calc(var(--u)*29);border:calc(var(--u)*2) solid #9a968f;box-shadow:0 calc(var(--u)*20) calc(var(--u)*34) rgba(0,0,0,.32);transform:rotate(0deg);"><div class="uis-box" style="left:calc(var(--u)*5);top:calc(var(--u)*5);width:calc(var(--u)*116);height:calc(var(--u)*254);background:#fff;border-radius:calc(var(--u)*24);overflow:hidden;"><div class="uis-t" style="left:calc(var(--u)*22);top:calc(var(--u)*9);font-size:calc(var(--u)*7.5);color:#111;font-weight:700;">9:41</div>
+                <div class="uis-pill" style="left:calc(var(--u)*33.0);top:calc(var(--u)*7);width:calc(var(--u)*48);height:calc(var(--u)*13);background:#000;color:#fff;font-size:calc(var(--u)*10);font-weight:500;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*84);top:calc(var(--u)*11);width:calc(var(--u)*22);height:calc(var(--u)*6);background:#111;border-radius:calc(var(--u)*2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*9);top:calc(var(--u)*27);width:calc(var(--u)*4.5);height:calc(var(--u)*5.625);background:#5c6049;border-radius:calc(var(--u)*0);border-radius:calc(var(--u)*4.5) 0;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*17);top:calc(var(--u)*28);font-size:calc(var(--u)*4.8);color:#1f211c;font-weight:600;letter-spacing:.14em;">BEECHMONT</div>
+                <div class="uis-t" style="left:calc(var(--u)*76);top:calc(var(--u)*26);font-size:calc(var(--u)*7);color:#1f211c;font-weight:400;">&#9825; &#9786; &#8801;</div>
+                <div class="uis-box" style="left:calc(var(--u)*6);top:calc(var(--u)*40);width:calc(var(--u)*104);height:calc(var(--u)*218);background:#e1dcd4;border-radius:calc(var(--u)*6);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*8);top:calc(var(--u)*42);width:calc(var(--u)*100);height:calc(var(--u)*100);background:url(assets/image/ui/bm-chair.webp) center/cover;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*12);top:calc(var(--u)*150);font-size:calc(var(--u)*9.5);color:#1f211c;font-weight:600;line-height:1.2;">Warm rooms,<br>&ndash; made to last</div>
+                <div class="uis-t" style="left:calc(var(--u)*12);top:calc(var(--u)*178);font-size:calc(var(--u)*4.3);color:#555;font-weight:400;line-height:1.65;">Small-batch furniture in solid oak,<br>walnut and soft woven fabrics. Fairly<br>priced, delivered to your door, and built<br>to be loved for decades.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*12);top:calc(var(--u)*214);width:calc(var(--u)*55);height:calc(var(--u)*13);background:#5c6049;color:#fff;font-size:calc(var(--u)*4.2);font-weight:500;">Shop the collection &#8594;</div></div></div></div>
+              </div>
             </a>
             <div class="work-body">
               <div class="work-title-row">
@@ -356,8 +453,38 @@
           </article>
 
           <article class="work-card">
-            <a href="project-quillmont.html" class="work-media">
-              <img src="assets/image/work-quillmont.webp" alt="Quillmont financial planning and advisory website displayed on laptop and mobile" width="644" height="528">
+            <a href="project-quillmont.html" class="work-media uis-card-wrap" aria-label="Quillmont financial planning and advisory website displayed on laptop and mobile">
+              <div class="uis uis--w644" aria-hidden="true">
+                <div style="left:0;top:calc(var(--u)*-22.5);width:100%;height:calc(var(--u)*528);"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:#fde6dd;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*470);top:calc(var(--u)*0);width:calc(var(--u)*174);height:calc(var(--u)*165);background:#fbd3c8;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*628);top:calc(var(--u)*0);width:calc(var(--u)*16);height:calc(var(--u)*158);background:#e9a596;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*400);width:calc(var(--u)*80);height:calc(var(--u)*128);background:#e8dadd;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*628);top:calc(var(--u)*412);width:calc(var(--u)*16);height:calc(var(--u)*116);background:#1f3055;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*40);top:calc(var(--u)*38);font-size:calc(var(--u)*20);color:#1f3055;font-weight:700;"><b>&#9650;<span style="font-size:70%">&#9650;</span></b> Quillmont</div>
+                <div class="uis-pill" style="left:calc(var(--u)*397);top:calc(var(--u)*34);width:calc(var(--u)*207);height:calc(var(--u)*34);background:#1f3055;color:#fff;font-size:calc(var(--u)*12.5);font-weight:500;border-radius:calc(var(--u)*0);">Financial Planning &amp; Advisory</div>
+                <div class="uis-box" style="left:calc(var(--u)*78);top:calc(var(--u)*150);width:calc(var(--u)*500);height:calc(var(--u)*324);background:#12141c;border-radius:calc(var(--u)*14);border:calc(var(--u)*1) solid #6b6f7a;"><div class="uis-box" style="left:calc(var(--u)*12);top:calc(var(--u)*12);width:calc(var(--u)*474);height:calc(var(--u)*298);background:#1f3055;border-radius:calc(var(--u)*2);overflow:hidden;"><div class="uis-t" style="left:calc(var(--u)*44);top:calc(var(--u)*8);font-size:calc(var(--u)*7);color:#fff;font-weight:700;"><b>&#9650;<span style="font-size:70%">&#9650;</span></b> Quillmont</div>
+                <div class="uis-t" style="left:calc(var(--u)*266);top:calc(var(--u)*10);font-size:calc(var(--u)*5);color:#fff;font-weight:400;">Home</div>
+                <div class="uis-t" style="left:calc(var(--u)*287);top:calc(var(--u)*10);font-size:calc(var(--u)*5);color:#fff;font-weight:400;">Service</div>
+                <div class="uis-t" style="left:calc(var(--u)*311);top:calc(var(--u)*10);font-size:calc(var(--u)*5);color:#fff;font-weight:400;">Company</div>
+                <div class="uis-t" style="left:calc(var(--u)*341);top:calc(var(--u)*10);font-size:calc(var(--u)*5);color:#fff;font-weight:400;">Career</div>
+                <div class="uis-t" style="left:calc(var(--u)*364);top:calc(var(--u)*10);font-size:calc(var(--u)*5);color:#fff;font-weight:400;">Blog</div>
+                <div class="uis-pill" style="left:calc(var(--u)*382);top:calc(var(--u)*5);width:calc(var(--u)*44);height:calc(var(--u)*15);background:#fde6dd;color:#1f3055;font-size:calc(var(--u)*5);font-weight:500;border-radius:calc(var(--u)*0);">Contact us</div>
+                <div class="uis-t" style="left:calc(var(--u)*44);top:calc(var(--u)*115);font-size:calc(var(--u)*17.5);color:#fff;font-weight:700;line-height:1.2;">Plan, Grow and<br>Protect Your Wealth<br>with Quillmont</div>
+                <div class="uis-t" style="left:calc(var(--u)*44);top:calc(var(--u)*185);font-size:calc(var(--u)*5.5);color:#c3cbe0;font-weight:400;line-height:1.7;">Clear financial advice for families and growing businesses, from<br>your first budget to a comfortable retirement.</div>
+                <div class="uis-box" style="left:calc(var(--u)*248);top:calc(var(--u)*49);width:calc(var(--u)*182);height:calc(var(--u)*213);background:url(assets/image/ui/qm-meeting.webp) center/cover;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*285);width:calc(var(--u)*474);height:calc(var(--u)*13);background:#fff;border-radius:calc(var(--u)*0);"></div></div></div>
+                <div class="uis-box" style="left:calc(var(--u)*38);top:calc(var(--u)*473);width:calc(var(--u)*582);height:calc(var(--u)*17);background:linear-gradient(#e6e9ef,#a7adba);border-radius:calc(var(--u)*3);border-radius:calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*20) calc(var(--u)*20);box-shadow:0 calc(var(--u)*14) calc(var(--u)*22) rgba(0,0,0,.2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*288);top:calc(var(--u)*473);width:calc(var(--u)*80);height:calc(var(--u)*6);background:#9aa0ad;border-radius:calc(var(--u)*0);border-radius:0 0 calc(var(--u)*8) calc(var(--u)*8);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*480);top:calc(var(--u)*236);width:calc(var(--u)*126);height:calc(var(--u)*264);background:#0b0d10;border-radius:calc(var(--u)*29);border:calc(var(--u)*2) solid #9a968f;box-shadow:0 calc(var(--u)*20) calc(var(--u)*34) rgba(0,0,0,.32);transform:rotate(0deg);"><div class="uis-box" style="left:calc(var(--u)*5);top:calc(var(--u)*5);width:calc(var(--u)*116);height:calc(var(--u)*254);background:#1f3055;border-radius:calc(var(--u)*24);overflow:hidden;"><div class="uis-t" style="left:calc(var(--u)*22);top:calc(var(--u)*9);font-size:calc(var(--u)*7.5);color:#fff;font-weight:700;">9:41</div>
+                <div class="uis-pill" style="left:calc(var(--u)*33.0);top:calc(var(--u)*7);width:calc(var(--u)*48);height:calc(var(--u)*13);background:#000;color:#fff;font-size:calc(var(--u)*10);font-weight:500;"></div>
+                <div class="uis-box" style="left:calc(var(--u)*84);top:calc(var(--u)*11);width:calc(var(--u)*22);height:calc(var(--u)*6);background:#fff;border-radius:calc(var(--u)*2);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*29);font-size:calc(var(--u)*5.5);color:#fff;font-weight:700;"><b>&#9650;<span style="font-size:70%">&#9650;</span></b> Quillmont</div>
+                <div class="uis-t" style="left:calc(var(--u)*96);top:calc(var(--u)*25);font-size:calc(var(--u)*10);color:#fff;font-weight:400;">&#8801;</div>
+                <div class="uis-t" style="left:calc(var(--u)*17);top:calc(var(--u)*8);font-size:calc(var(--u)*6);color:#fff;font-weight:700;">9:41</div>
+                <div class="uis-t" style="left:calc(var(--u)*9);top:calc(var(--u)*49);font-size:calc(var(--u)*10.5);color:#fff;font-weight:700;line-height:1.22;">Plan, Grow and<br>Protect Your<br>Wealth with<br>Quillmont</div>
+                <div class="uis-t" style="left:calc(var(--u)*9);top:calc(var(--u)*106);font-size:calc(var(--u)*4.3);color:#c3cbe0;font-weight:400;line-height:1.7;">Clear financial advice for families and<br>growing businesses, from your first<br>budget to a comfortable retirement.</div>
+                <div class="uis-box" style="left:calc(var(--u)*9);top:calc(var(--u)*133);width:calc(var(--u)*98);height:calc(var(--u)*121);background:url(assets/image/ui/qm-meeting.webp) center/cover;border-radius:calc(var(--u)*0);"></div></div></div></div>
+              </div>
             </a>
             <div class="work-body">
               <div class="work-title-row">
@@ -371,8 +498,104 @@
           </article>
 
           <article class="work-card">
-            <a href="project-queuro.html" class="work-media">
-              <img src="assets/image/work-queuro.webp" alt="Queuora social media scheduler web app displayed on laptop and mobile" width="644" height="528">
+            <a href="project-queuro.html" class="work-media uis-card-wrap" aria-label="Queuora social media scheduler web app on a laptop with channel stats and post queue cards">
+              <div class="uis uis--w644" aria-hidden="true">
+                <div style="left:0;top:calc(var(--u)*-22.5);width:100%;height:calc(var(--u)*528);"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:linear-gradient(105deg,#d9e6ff,#f6f9ff 70%);border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*644);height:calc(var(--u)*528);background:repeating-linear-gradient(90deg,transparent 0 calc(var(--u)*43),rgba(29,78,216,.07) 0 calc(var(--u)*44)),repeating-linear-gradient(transparent 0 calc(var(--u)*43),rgba(29,78,216,.07) 0 calc(var(--u)*44));border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*32);top:calc(var(--u)*34);width:calc(var(--u)*25.0);height:calc(var(--u)*25.0);background:#1a5cf5;border-radius:calc(var(--u)*7.000000000000001);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*38.0);top:calc(var(--u)*40.0);width:calc(var(--u)*11.5);height:calc(var(--u)*11.5);background:transparent;border-radius:calc(var(--u)*25.0);border:calc(var(--u)*2.0) solid #fff;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*63.0);top:calc(var(--u)*34.8);font-size:calc(var(--u)*20);color:#0b1d3e;font-weight:700;">Queu<i style="font-family:Georgia,serif;font-weight:400;color:#1a5cf5">ora</i></div>
+                <div class="uis-pill" style="left:calc(var(--u)*442);top:calc(var(--u)*40);width:calc(var(--u)*162);height:calc(var(--u)*34);background:#1d4ed8;color:#fff;font-size:calc(var(--u)*12.5);font-weight:500;border-radius:calc(var(--u)*0);letter-spacing:.2em;">SOCIAL MEDIA</div>
+                <div class="uis-box" style="left:calc(var(--u)*78);top:calc(var(--u)*150);width:calc(var(--u)*500);height:calc(var(--u)*324);background:#12141c;border-radius:calc(var(--u)*14);border:calc(var(--u)*1) solid #6b6f7a;"><div class="uis-box" style="left:calc(var(--u)*12);top:calc(var(--u)*12);width:calc(var(--u)*474);height:calc(var(--u)*298);background:#fff;border-radius:calc(var(--u)*2);overflow:hidden;"><div class="uis-box" style="left:calc(var(--u)*52);top:calc(var(--u)*8);width:calc(var(--u)*9.375);height:calc(var(--u)*9.375);background:#1a5cf5;border-radius:calc(var(--u)*2.6250000000000004);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*54.25);top:calc(var(--u)*10.25);width:calc(var(--u)*4.3125);height:calc(var(--u)*4.3125);background:transparent;border-radius:calc(var(--u)*9.375);border:calc(var(--u)*0.75) solid #fff;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*63.625);top:calc(var(--u)*8.3);font-size:calc(var(--u)*7.5);color:#0b1d3e;font-weight:700;">Queu<i style="font-family:Georgia,serif;font-weight:400;color:#1a5cf5">ora</i></div>
+                <div class="uis-t" style="left:calc(var(--u)*177);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:600;">Home</div>
+                <div class="uis-t" style="left:calc(var(--u)*204);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:400;">Features</div>
+                <div class="uis-t" style="left:calc(var(--u)*238);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:400;">Solutions</div>
+                <div class="uis-t" style="left:calc(var(--u)*274);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:400;">Analytics</div>
+                <div class="uis-t" style="left:calc(var(--u)*309);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:400;">Pricing</div>
+                <div class="uis-t" style="left:calc(var(--u)*395);top:calc(var(--u)*11);font-size:calc(var(--u)*5.3);color:#0b1d3e;font-weight:600;">Login</div>
+                <div class="uis-pill" style="left:calc(var(--u)*416);top:calc(var(--u)*6);width:calc(var(--u)*34);height:calc(var(--u)*16);background:#0b1d3e;color:#fff;font-size:calc(var(--u)*5);font-weight:500;">Sign Up</div>
+                <div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*27);width:calc(var(--u)*474);height:calc(var(--u)*271);background:#f4f7ff;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-pill" style="left:calc(var(--u)*204);top:calc(var(--u)*40);width:calc(var(--u)*66);height:calc(var(--u)*11);background:#fff;color:#0b1d3e;font-size:calc(var(--u)*4);font-weight:500;">&#8226; Your Social Media Workspace</div>
+                <div class="uis-center" style="left:calc(var(--u)*0);top:calc(var(--u)*57);width:calc(var(--u)*474);font-size:calc(var(--u)*19);line-height:1.2;color:#0b1d3e;font-weight:700;">Plan Once, <i style="font-family:Georgia,serif;font-weight:400;color:#1a5cf5">Post Everywhere,</i><br>and Never Miss a Slot</div>
+                <div class="uis-center" style="left:calc(var(--u)*0);top:calc(var(--u)*109);width:calc(var(--u)*474);font-size:calc(var(--u)*5.6);line-height:1.6;color:#566079;">Write a post once, tailor it for each network, and add it to your queue.<br>Queuora keeps your calendar full and tracks what performs best.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*172);top:calc(var(--u)*132);width:calc(var(--u)*62);height:calc(var(--u)*16);background:#1a5cf5;color:#fff;font-size:calc(var(--u)*5.2);font-weight:500;">Start Scheduling &#8599;</div>
+                <div class="uis-pill" style="left:calc(var(--u)*240);top:calc(var(--u)*132);width:calc(var(--u)*63);height:calc(var(--u)*16);background:#e7eeff;color:#0b1d3e;font-size:calc(var(--u)*5.2);font-weight:500;">See How It Works &#8599;</div>
+                <div class="uis-box" style="left:calc(var(--u)*106);top:calc(var(--u)*167);width:calc(var(--u)*254);height:calc(var(--u)*140);background:#f4f7ff;border-radius:calc(var(--u)*6);overflow:hidden;border:calc(var(--u)*2) solid #0b1d3e;"><div class="uis-box" style="left:calc(var(--u)*0);top:calc(var(--u)*0);width:calc(var(--u)*58);height:calc(var(--u)*130);background:#fff;border-radius:calc(var(--u)*0);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*6);top:calc(var(--u)*7);width:calc(var(--u)*6.875);height:calc(var(--u)*6.875);background:#1a5cf5;border-radius:calc(var(--u)*1.9250000000000003);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*7.65);top:calc(var(--u)*8.65);width:calc(var(--u)*3.1625);height:calc(var(--u)*3.1625);background:transparent;border-radius:calc(var(--u)*6.875);border:calc(var(--u)*0.55) solid #fff;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*14.525);top:calc(var(--u)*7.22);font-size:calc(var(--u)*5.5);color:#0b1d3e;font-weight:700;">Queu<i style="font-family:Georgia,serif;font-weight:400;color:#1a5cf5">ora</i></div>
+                <div class="uis-pill" style="left:calc(var(--u)*6);top:calc(var(--u)*20);width:calc(var(--u)*46);height:calc(var(--u)*10);background:#1a5cf5;color:#fff;font-size:calc(var(--u)*4);font-weight:500;">+ Create post</div>
+                <div class="uis-box" style="left:calc(var(--u)*4);top:calc(var(--u)*36);width:calc(var(--u)*50);height:calc(var(--u)*10);background:#dfe9ff;border-radius:calc(var(--u)*2);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*38);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Dashboard</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*49);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Create post</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*60);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Queue</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*71);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Calendar</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*82);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Drafts</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*93);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Analytics</div>
+                <div class="uis-t" style="left:calc(var(--u)*10);top:calc(var(--u)*104);font-size:calc(var(--u)*4.5);color:#0b1d3e;font-weight:400;">Settings</div>
+                <div class="uis-t" style="left:calc(var(--u)*66);top:calc(var(--u)*6);font-size:calc(var(--u)*5.5);color:#0b1d3e;font-weight:700;">Dashboard</div>
+                <div class="uis-t" style="left:calc(var(--u)*66);top:calc(var(--u)*24);font-size:calc(var(--u)*8);color:#0b1d3e;font-weight:700;">Good morning, <i style="font-family:Georgia,serif;font-weight:400;color:#1a5cf5">Upasi</i></div>
+                <div class="uis-t" style="left:calc(var(--u)*66);top:calc(var(--u)*35);font-size:calc(var(--u)*3.8);color:#667;font-weight:400;">6 posts are lined up this week.</div>
+                <div class="uis-box" style="left:calc(var(--u)*66);top:calc(var(--u)*45);width:calc(var(--u)*82);height:calc(var(--u)*34);background:#fff;border-radius:calc(var(--u)*3);border:1px solid #e3e9f6;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*51);font-size:calc(var(--u)*4);color:#667;font-weight:400;">Scheduled</div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*60);font-size:calc(var(--u)*9);color:#0b1d3e;font-weight:700;">18</div>
+                <div class="uis-t" style="left:calc(var(--u)*118);top:calc(var(--u)*62);font-size:calc(var(--u)*6);color:#1f9d63;font-weight:400;">&#9601;&#9602;&#9603;&#9605;&#9606;</div>
+                <div class="uis-box" style="left:calc(var(--u)*154);top:calc(var(--u)*45);width:calc(var(--u)*82);height:calc(var(--u)*34);background:#fff;border-radius:calc(var(--u)*3);border:1px solid #e3e9f6;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*160);top:calc(var(--u)*51);font-size:calc(var(--u)*4);color:#667;font-weight:400;">Drafts</div>
+                <div class="uis-t" style="left:calc(var(--u)*160);top:calc(var(--u)*60);font-size:calc(var(--u)*9);color:#0b1d3e;font-weight:700;">7</div>
+                <div class="uis-t" style="left:calc(var(--u)*206);top:calc(var(--u)*62);font-size:calc(var(--u)*6);color:#1f9d63;font-weight:400;">&#9601;&#9602;&#9603;&#9605;&#9606;</div>
+                <div class="uis-box" style="left:calc(var(--u)*66);top:calc(var(--u)*84);width:calc(var(--u)*82);height:calc(var(--u)*34);background:#fff;border-radius:calc(var(--u)*3);border:1px solid #e3e9f6;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*90);font-size:calc(var(--u)*4);color:#667;font-weight:400;">Sent this week</div>
+                <div class="uis-t" style="left:calc(var(--u)*72);top:calc(var(--u)*99);font-size:calc(var(--u)*9);color:#0b1d3e;font-weight:700;">12</div>
+                <div class="uis-t" style="left:calc(var(--u)*118);top:calc(var(--u)*101);font-size:calc(var(--u)*6);color:#1f9d63;font-weight:400;">&#9601;&#9602;&#9603;&#9605;&#9606;</div>
+                <div class="uis-box" style="left:calc(var(--u)*154);top:calc(var(--u)*84);width:calc(var(--u)*82);height:calc(var(--u)*34);background:#fff;border-radius:calc(var(--u)*3);border:1px solid #e3e9f6;"></div>
+                <div class="uis-t" style="left:calc(var(--u)*160);top:calc(var(--u)*90);font-size:calc(var(--u)*4);color:#667;font-weight:400;">Total reach</div>
+                <div class="uis-t" style="left:calc(var(--u)*160);top:calc(var(--u)*99);font-size:calc(var(--u)*9);color:#0b1d3e;font-weight:700;">48.2k</div>
+                <div class="uis-t" style="left:calc(var(--u)*206);top:calc(var(--u)*101);font-size:calc(var(--u)*6);color:#1f9d63;font-weight:400;">&#9601;&#9602;&#9603;&#9605;&#9606;</div></div></div></div>
+                <div class="uis-box" style="left:calc(var(--u)*38);top:calc(var(--u)*473);width:calc(var(--u)*582);height:calc(var(--u)*17);background:linear-gradient(#e6e9ef,#a7adba);border-radius:calc(var(--u)*3);border-radius:calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*20) calc(var(--u)*20);box-shadow:0 calc(var(--u)*14) calc(var(--u)*22) rgba(0,0,0,.2);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*288);top:calc(var(--u)*473);width:calc(var(--u)*80);height:calc(var(--u)*6);background:#9aa0ad;border-radius:calc(var(--u)*0);border-radius:0 0 calc(var(--u)*8) calc(var(--u)*8);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*424);top:calc(var(--u)*246);width:calc(var(--u)*198);height:calc(var(--u)*154);background:#f6f9ff;border-radius:calc(var(--u)*9);box-shadow:0 calc(var(--u)*10) calc(var(--u)*26) rgba(0,0,0,.14);box-shadow:0 calc(var(--u)*14) calc(var(--u)*30) rgba(20,40,90,.2);"><div class="uis-t" style="left:calc(var(--u)*12);top:calc(var(--u)*11);font-size:calc(var(--u)*7.5);color:#0b1d3e;font-weight:400;"><b>Queue</b> 18 &nbsp; Drafts 7 &nbsp; Sent</div>
+                <div class="uis-pill" style="left:calc(var(--u)*143);top:calc(var(--u)*8);width:calc(var(--u)*48);height:calc(var(--u)*15);background:#1d4ed8;color:#fff;font-size:calc(var(--u)*5.5);font-weight:500;">+ New post</div>
+                <div class="uis-t" style="left:calc(var(--u)*12);top:calc(var(--u)*31);font-size:calc(var(--u)*6);color:#0b1d3e;font-weight:400;"><b>Today &middot; Monday, December 14</b></div>
+                <div class="uis-t" style="left:calc(var(--u)*8);top:calc(var(--u)*48);font-size:calc(var(--u)*5);color:#667;font-weight:400;">10:30 AM</div>
+                <div class="uis-box" style="left:calc(var(--u)*40);top:calc(var(--u)*43);width:calc(var(--u)*151);height:calc(var(--u)*33);background:#fff;border-radius:calc(var(--u)*5);border:1px solid #e3e9f6;"></div>
+                <div class="uis-pill" style="left:calc(var(--u)*44);top:calc(var(--u)*47);width:calc(var(--u)*11);height:calc(var(--u)*11);background:#d62976;color:#fff;font-size:calc(var(--u)*6);font-weight:700;border-radius:calc(var(--u)*3);">&#9678;</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*47);font-size:calc(var(--u)*5.8);color:#0b1d3e;font-weight:700;">upasi.studio</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*56);font-size:calc(var(--u)*4.6);color:#445;font-weight:400;line-height:1.35;">Monsoon blend returns tomorrow with free<br>delivery.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*152);top:calc(var(--u)*46);width:calc(var(--u)*35);height:calc(var(--u)*9);background:#dfe9ff;color:#0b1d3e;font-size:calc(var(--u)*4.2);font-weight:500;">Scheduled</div>
+                <div class="uis-box" style="left:calc(var(--u)*163);top:calc(var(--u)*59);width:calc(var(--u)*24);height:calc(var(--u)*13);background:linear-gradient(135deg,#9cc4ff,#3d7ff5);border-radius:calc(var(--u)*3);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*8);top:calc(var(--u)*84);font-size:calc(var(--u)*5);color:#667;font-weight:400;">2:00 PM</div>
+                <div class="uis-box" style="left:calc(var(--u)*40);top:calc(var(--u)*79);width:calc(var(--u)*151);height:calc(var(--u)*33);background:#fff;border-radius:calc(var(--u)*5);border:1px solid #e3e9f6;"></div>
+                <div class="uis-pill" style="left:calc(var(--u)*44);top:calc(var(--u)*83);width:calc(var(--u)*11);height:calc(var(--u)*11);background:#0a66c2;color:#fff;font-size:calc(var(--u)*6);font-weight:700;border-radius:calc(var(--u)*3);">in</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*83);font-size:calc(var(--u)*5.8);color:#0b1d3e;font-weight:700;">Upasi Studio Co.</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*92);font-size:calc(var(--u)*4.6);color:#445;font-weight:400;line-height:1.35;">5 mistakes that make home coffee taste flat.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*152);top:calc(var(--u)*82);width:calc(var(--u)*35);height:calc(var(--u)*9);background:#dfe9ff;color:#0b1d3e;font-size:calc(var(--u)*4.2);font-weight:500;">Scheduled</div>
+                <div class="uis-box" style="left:calc(var(--u)*163);top:calc(var(--u)*95);width:calc(var(--u)*24);height:calc(var(--u)*13);background:linear-gradient(135deg,#bcb8ff,#4d3de0);border-radius:calc(var(--u)*3);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*8);top:calc(var(--u)*120);font-size:calc(var(--u)*5);color:#667;font-weight:400;">6:15 PM</div>
+                <div class="uis-box" style="left:calc(var(--u)*40);top:calc(var(--u)*115);width:calc(var(--u)*151);height:calc(var(--u)*33);background:#fff;border-radius:calc(var(--u)*5);border:1px solid #e3e9f6;"></div>
+                <div class="uis-pill" style="left:calc(var(--u)*44);top:calc(var(--u)*119);width:calc(var(--u)*11);height:calc(var(--u)*11);background:#1877f2;color:#fff;font-size:calc(var(--u)*6);font-weight:700;border-radius:calc(var(--u)*3);">f</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*119);font-size:calc(var(--u)*5.8);color:#0b1d3e;font-weight:700;">Upasi Studio Caf&eacute;</div>
+                <div class="uis-t" style="left:calc(var(--u)*58);top:calc(var(--u)*128);font-size:calc(var(--u)*4.6);color:#445;font-weight:400;line-height:1.35;">Roasting 40 kilos before the weekend rush.</div>
+                <div class="uis-pill" style="left:calc(var(--u)*152);top:calc(var(--u)*118);width:calc(var(--u)*35);height:calc(var(--u)*9);background:#fdeec0;color:#0b1d3e;font-size:calc(var(--u)*4.2);font-weight:500;">Approval</div>
+                <div class="uis-box" style="left:calc(var(--u)*163);top:calc(var(--u)*131);width:calc(var(--u)*24);height:calc(var(--u)*13);background:linear-gradient(135deg,#ffb3d1,#d61f6c);border-radius:calc(var(--u)*3);"></div></div>
+                <div class="uis-box" style="left:calc(var(--u)*16);top:calc(var(--u)*312);width:calc(var(--u)*168);height:calc(var(--u)*133);background:#fff;border-radius:calc(var(--u)*9);box-shadow:0 calc(var(--u)*10) calc(var(--u)*26) rgba(0,0,0,.14);box-shadow:0 calc(var(--u)*14) calc(var(--u)*30) rgba(20,40,90,.2);"><div class="uis-pill" style="left:calc(var(--u)*11);top:calc(var(--u)*9);width:calc(var(--u)*12);height:calc(var(--u)*12);background:#1877f2;color:#fff;font-size:calc(var(--u)*7);font-weight:700;border-radius:calc(var(--u)*3);">f</div>
+                <div class="uis-t" style="left:calc(var(--u)*28);top:calc(var(--u)*10);font-size:calc(var(--u)*8);color:#0b1d3e;font-weight:700;">Facebook</div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*26);width:calc(var(--u)*146);height:calc(var(--u)*4);background:#e5ecfb;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*26);width:calc(var(--u)*128.48);height:calc(var(--u)*4);background:#1d4ed8;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*11);top:calc(var(--u)*34);font-size:calc(var(--u)*5.5);color:#667;font-weight:400;">7k likes &middot; 5k comments &middot; 3k shares</div>
+                <div class="uis-pill" style="left:calc(var(--u)*11);top:calc(var(--u)*49);width:calc(var(--u)*12);height:calc(var(--u)*12);background:#000;color:#fff;font-size:calc(var(--u)*7);font-weight:700;border-radius:calc(var(--u)*3);">X</div>
+                <div class="uis-t" style="left:calc(var(--u)*28);top:calc(var(--u)*50);font-size:calc(var(--u)*8);color:#0b1d3e;font-weight:700;">X</div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*66);width:calc(var(--u)*146);height:calc(var(--u)*4);background:#e5ecfb;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*66);width:calc(var(--u)*122.64);height:calc(var(--u)*4);background:#1d4ed8;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*11);top:calc(var(--u)*74);font-size:calc(var(--u)*5.5);color:#667;font-weight:400;">11.7k likes &middot; 3.2k comments &middot; 7.1k shares</div>
+                <div class="uis-pill" style="left:calc(var(--u)*11);top:calc(var(--u)*89);width:calc(var(--u)*12);height:calc(var(--u)*12);background:#d62976;color:#fff;font-size:calc(var(--u)*7);font-weight:700;border-radius:calc(var(--u)*3);">&#9678;</div>
+                <div class="uis-t" style="left:calc(var(--u)*28);top:calc(var(--u)*90);font-size:calc(var(--u)*8);color:#0b1d3e;font-weight:700;">Instagram</div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*106);width:calc(var(--u)*146);height:calc(var(--u)*4);background:#e5ecfb;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-box" style="left:calc(var(--u)*11);top:calc(var(--u)*106);width:calc(var(--u)*135.78);height:calc(var(--u)*4);background:#0b1d3e;border-radius:calc(var(--u)*4);"></div>
+                <div class="uis-t" style="left:calc(var(--u)*11);top:calc(var(--u)*114);font-size:calc(var(--u)*5.5);color:#667;font-weight:400;">18k likes &middot; 9k comments &middot; 5k shares</div></div></div>
+              </div>
             </a>
             <div class="work-body">
               <div class="work-title-row">
@@ -380,7 +603,7 @@
                 <span class="work-tag">HTML &middot; CSS &middot; JS</span>
               </div>
               <p class="work-desc">
-                Built with HTML, CSS and JavaScript as a social media scheduler prototype featuring a single multi-network composer, week-and-month calendar, auto-slot queue, drafts board and plain-language reports.
+                Built with HTML, Tailwind CSS, JavaScript and GSAP as a social media scheduler prototype featuring a single multi-network composer, week-and-month calendar, auto-slot queue, drafts board and plain-language reports.
               </p>
             </div>
           </article>
@@ -945,7 +1168,10 @@
 
         <div class="experience-grid">
           <div class="experience-media">
-            <img src="assets/image/experience-workspace.webp" alt="Laptop code editor and Figma UI wireframe workspace">
+            <video class="experience-video" autoplay muted loop playsinline preload="metadata" width="1440" height="1440" poster="assets/image/experience-poster.webp" aria-label="Short video of Upasi Shah&rsquo;s frontend work experience">
+              <source src="assets/video/experience.mp4" type="video/mp4">
+              <img src="assets/image/experience-poster.webp" alt="Upasi Shah&rsquo;s frontend work experience">
+            </video>
           </div>
 
           <div class="experience-list">
@@ -1116,7 +1342,7 @@
               </span>
               <span class="footer-contact-text">
                 <span class="footer-contact-label">Based in</span>
-                <span class="footer-contact-value">Gujarat, India</span>
+                <span class="footer-contact-value">Nadiad, Gujarat, India</span>
               </span>
             </div>
           </div>
@@ -1135,6 +1361,7 @@
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
   <script src="assets/js/script.js"></script>
 </body>
 </html>
