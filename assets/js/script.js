@@ -152,11 +152,11 @@
         }
 
         if (!prefersReducedMotion) {
-          dot.vx = (dot.vx + (targetX - dot.x) * 0.045) * 0.82;
-          dot.vy = (dot.vy + (targetY - dot.y) * 0.045) * 0.82;
+          dot.vx = (dot.vx + (targetX - dot.x) * 0.036) * 0.82;
+          dot.vy = (dot.vy + (targetY - dot.y) * 0.036) * 0.82;
           dot.x += dot.vx;
           dot.y += dot.vy;
-          dot.energy += (energy - dot.energy) * 0.055;
+          dot.energy += (energy - dot.energy) * 0.044;
 
           if (
             Math.abs(dot.vx) > 0.02 ||
@@ -348,7 +348,7 @@
           // Build one full 0..9 spin plus landing sequence so every digit rolls smoothly
           const steps = 10 + targetDigit;
           trackEl.style.setProperty("--roll-steps", String(steps));
-          trackEl.style.setProperty("--roll-delay", `${digitIndex * 110}ms`);
+          trackEl.style.setProperty("--roll-delay", `${digitIndex * 138}ms`);
 
           for (let n = 0; n <= steps; n += 1) {
             const glyph = document.createElement("span");
@@ -404,26 +404,44 @@
       return;
     }
 
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    let hoverTimer = 0;
+
+    function setOpen(target) {
+      items.forEach((item) => {
+        const isTarget = item === target;
+        item.classList.toggle("is-open", isTarget);
+        const btn = item.querySelector(".service-summary");
+        if (btn) {
+          btn.setAttribute("aria-expanded", isTarget ? "true" : "false");
+        }
+      });
+    }
+
     items.forEach((item) => {
       const trigger = item.querySelector(".service-summary");
       if (!trigger) {
         return;
       }
 
-      trigger.addEventListener("click", () => {
-        const willOpen = !item.classList.contains("is-open");
-        items.forEach((other) => {
-          other.classList.remove("is-open");
-          const btn = other.querySelector(".service-summary");
-          if (btn) {
-            btn.setAttribute("aria-expanded", "false");
-          }
-        });
-
-        if (willOpen) {
-          item.classList.add("is-open");
-          trigger.setAttribute("aria-expanded", "true");
+      // Mouse: opening follows the pointer, and the previously open item closes
+      item.addEventListener("pointerenter", (event) => {
+        if (!canHover || event.pointerType !== "mouse") {
+          return;
         }
+        window.clearTimeout(hoverTimer);
+        hoverTimer = window.setTimeout(() => setOpen(item), 60);
+      });
+
+      item.addEventListener("pointerleave", () => {
+        window.clearTimeout(hoverTimer);
+      });
+
+      // Touch and keyboard: tap or Enter toggles; a mouse click on a hovered item keeps it open
+      trigger.addEventListener("click", (event) => {
+        const fromMouse = canHover && event.detail > 0;
+        const willOpen = fromMouse ? true : !item.classList.contains("is-open");
+        setOpen(willOpen ? item : null);
       });
     });
   }
@@ -498,7 +516,7 @@
 
             const word = document.createElement("span");
             word.className = "heading-word";
-            word.style.setProperty("--word-delay", `${Math.min(wordIndex, 10) * 45}ms`);
+            word.style.setProperty("--word-delay", `${Math.min(wordIndex, 10) * 56}ms`);
             word.textContent = token;
 
             mask.appendChild(word);
@@ -749,8 +767,8 @@
       lastTime = now;
 
       if (!prefersReducedMotion) {
-        scroll += dt * 0.055;
-        legPhase += dt * 0.013;
+        scroll += dt * 0.044;
+        legPhase += dt * 0.0104;
       }
 
       ctx.clearRect(0, 0, width, height);
@@ -777,7 +795,7 @@
         if (!prefersReducedMotion) {
           p.x += p.vx * (dt * 0.06);
           p.y += p.vy * (dt * 0.06);
-          p.twinkle += dt * 0.0025;
+          p.twinkle += dt * 0.002;
           if (p.x < -4) p.x = width + 4;
           if (p.y > height * 0.72) {
             p.y = -3;
@@ -931,10 +949,44 @@
     }
 
     items.forEach((item, index) => {
-      item.style.setProperty("--exp-delay", `${index * 90}ms`);
+      item.style.setProperty("--exp-delay", `${index * 112}ms`);
     });
 
     list.classList.add("is-scroll-ready");
+
+    // Rows start staggered to the right and slide into line as the list scrolls into view
+    let shown = 0;
+    let slideId = 0;
+
+    function slideTarget() {
+      const rect = list.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const raw = Math.min(Math.max((vh * 0.95 - rect.top) / (vh * 0.62), 0), 1);
+      return 1 - Math.pow(1 - raw, 2);
+    }
+
+    function slideStep() {
+      const target = slideTarget();
+      shown += (target - shown) * 0.13;
+      if (Math.abs(target - shown) < 0.002) {
+        shown = target;
+      }
+      const step = Math.min(list.clientWidth * 0.2, 220);
+      items.forEach((item, index) => {
+        item.style.setProperty("--exp-shift", ((1 - shown) * index * step).toFixed(1) + "px");
+      });
+      slideId = shown === target ? 0 : requestAnimationFrame(slideStep);
+    }
+
+    function queueSlide() {
+      if (!slideId) {
+        slideId = requestAnimationFrame(slideStep);
+      }
+    }
+
+    window.addEventListener("scroll", queueSlide, { passive: true });
+    window.addEventListener("resize", queueSlide);
+    queueSlide();
 
     const revealList = () => {
       list.classList.add("is-revealed");
@@ -1056,9 +1108,9 @@
       slidesPerView: 1.25,
       spaceBetween: 12,
       loop: true,
-      speed: prefersReducedMotion ? 0 : 800,
+      speed: prefersReducedMotion ? 0 : 1000,
       grabCursor: true,
-      autoplay: prefersReducedMotion ? false : { delay: 2500, disableOnInteraction: false },
+      autoplay: prefersReducedMotion ? false : { delay: 3000, disableOnInteraction: false },
       keyboard: { enabled: true, onlyInViewport: true },
       breakpoints: {
         480: { slidesPerView: 2, spaceBetween: 14 },
@@ -1070,7 +1122,7 @@
   // Visitors who ask for less motion get a paused video with controls
   if (prefersReducedMotion) {
     // The showcase card is a link, so its video just holds the poster frame
-    document.querySelectorAll(".showcase-video").forEach((video) => {
+    document.querySelectorAll(".showcase-video, .hero-video").forEach((video) => {
       video.removeAttribute("autoplay");
       video.pause();
       video.load();

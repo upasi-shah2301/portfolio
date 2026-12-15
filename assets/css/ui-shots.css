@@ -1,6 +1,6 @@
 /* Project UI shots built in HTML and CSS. One unit (--u) is one pixel of the original artboard. */
 .uis-card-wrap { container-type: inline-size; position: relative; }
-.uis { position: absolute; inset: 0; overflow: hidden; text-align: left; letter-spacing: 0; line-height: 1.2; transition: transform 0.55s ease; }
+.uis { position: absolute; inset: 0; overflow: hidden; text-align: left; letter-spacing: 0; line-height: 1.2; transition: transform 0.688s ease; }
 .uis-card-wrap:hover .uis { transform: scale(1.03); }
 .uis div { position: absolute; box-sizing: border-box; }
 .uis .uis-t { white-space: nowrap; }
