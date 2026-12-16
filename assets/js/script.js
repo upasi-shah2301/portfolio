@@ -398,6 +398,48 @@
   /**
    * Support tap/keyboard click toggling on service rows alongside desktop CSS hover expansion.
    */
+  function initApproachTabs() {
+    const tabs = Array.from(document.querySelectorAll(".approach-tab"));
+    if (!tabs.length) {
+      return;
+    }
+
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    function activate(target) {
+      tabs.forEach((tab) => {
+        const on = tab === target;
+        tab.classList.toggle("is-active", on);
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute("aria-controls"));
+        if (panel) {
+          panel.classList.toggle("is-active", on);
+        }
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("pointerenter", (event) => {
+        if (canHover && event.pointerType === "mouse") {
+          activate(tab);
+        }
+      });
+      tab.addEventListener("click", () => activate(tab));
+      tab.addEventListener("focus", () => activate(tab));
+      tab.addEventListener("keydown", (event) => {
+        const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+        if (!step) {
+          return;
+        }
+        event.preventDefault();
+        tabs[(index + step + tabs.length) % tabs.length].focus();
+      });
+    });
+  }
+
+  initApproachTabs();
+
   function initServicesHoverAccordion() {
     const items = Array.from(document.querySelectorAll(".service-item"));
     if (!items.length) {
