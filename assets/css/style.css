@@ -685,7 +685,7 @@ footer[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 30%;
 }
 
 .hero-socials {
@@ -732,7 +732,6 @@ footer[id] {
 
 .hero-socials a:hover {
   color: var(--color-black);
-  transform: translateY(-2px);
 }
 
 .hero-socials a:hover::before {
@@ -1118,7 +1117,6 @@ footer[id] {
 
 .about-contact-item:hover .about-contact-icon {
   background-color: var(--color-brand);
-  transform: translateY(-2px);
 }
 
 .about-contact-item:hover .about-contact-value {
@@ -1832,7 +1830,6 @@ footer[id] {
 [id="why-3"]:checked ~ .why-grid .why-card:nth-child(3) .why-icon,
 [id="why-4"]:checked ~ .why-grid .why-card:nth-child(4) .why-icon {
   color: var(--color-black);
-  transform: rotate(22deg);
 }
 
 [id="why-1"]:checked ~ .why-grid .why-card:nth-child(1) .why-card-desc,
@@ -1862,7 +1859,6 @@ footer[id] {
 
   .why-section .why-grid:has(.why-card:hover) .why-card:not(:hover) .why-icon {
     color: var(--color-grey-01);
-    transform: rotate(0deg);
   }
 
   .why-section .why-grid:has(.why-card:hover) .why-card:not(:hover) .why-card-desc {
@@ -1883,7 +1879,6 @@ footer[id] {
 
   .why-section .why-grid .why-card:hover .why-icon {
     color: var(--color-black);
-    transform: rotate(22deg);
   }
 
   .why-section .why-grid .why-card:hover .why-card-desc {
@@ -2391,13 +2386,12 @@ footer[id] {
   transition: color 0.312s ease;
 }
 
-a.footer-contact-item:hover .footer-contact-icon {
+.footer-contact-item:hover .footer-contact-icon {
   background-color: var(--color-brand);
   border-color: var(--color-brand);
-  transform: translateY(-2px);
 }
 
-a.footer-contact-item:hover .footer-contact-value {
+.footer-contact-item:hover .footer-contact-value {
   color: #111317;
 }
 
@@ -2710,6 +2704,7 @@ a.footer-contact-item:hover .footer-contact-value {
   height: 100%;
   object-fit: contain;
 }
+
 
 .experience-role-text {
   min-width: 0;
@@ -4890,6 +4885,7 @@ a.footer-contact-item:hover .footer-contact-value {
     height: 46px;
   }
 
+
   .experience-role-wrap {
     gap: 12px;
   }
@@ -5350,6 +5346,7 @@ a.footer-contact-item:hover .footer-contact-value {
     height: 44px;
     border-radius: 12px;
   }
+
 
   .experience-meta {
     display: flex;
